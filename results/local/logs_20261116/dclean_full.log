@@ -1,0 +1,74 @@
+=== TeRDy valid scan 2026-11-16T22:14:50+08:00 ===
+  [scan] 4616330/4616330 facts (1722s, 2681 store-facts/s)
+[scan] done in 1722.0s | 1325.7 M pairs/s | 2681 store-facts/s (full query set per pass)
+[cache] work/dcf_TeRDy_valid_nb.npz sim=(494544, 512) val=(494544, 512)
+[stop] base MRR=0.312480 -> work/dcf_TeRDy_valid_scan.base.npz
+=== TeRDy valid eval 2026-11-16T22:47:55+08:00 ===
+  [chunk] 494544/494544 (1446s)
+[base] all=0.3124812 v1=0.3115557 v2=0.3134067
+[pick] cp    k=128 tau=0.1 g1=0.5 g2=0.0 v1=0.3295651 all=0.3303791
+[pick] dr    k=512 tau=0.1 g1=0.0 g2=40.0 v1=0.3799045 all=0.3808423
+[pick] both  k=256 tau=0.1 g1=5.0 g2=10.0 v1=0.3908079 all=0.3915297
+[pick] pure  k=128 tau=0.1 g1=0.0 g2=0.0 v1=0.3844109 all=0.3852505
+[out] results/local/dclean_full/TeRDy_valid.json
+CLEAN_EVAL_DONE 2026-11-16 23:12:31 elapsed=24.1 min
+=== TeRDy valid done 2026-11-16T23:12:32+08:00 ===
+overlay          30G  5.1G   25G  17% /
+=== TeRDy test scan 2026-11-16T23:12:32+08:00 ===
+  [scan] 4616330/4616330 facts (1755s, 2631 store-facts/s)
+[scan] done in 1754.8s | 1327.8 M pairs/s | 2631 store-facts/s (full query set per pass)
+[cache] work/dcf_TeRDy_test_nb.npz sim=(504718, 512) val=(504718, 512)
+[stop] base MRR=0.331398 -> work/dcf_TeRDy_test_scan.base.npz
+=== TeRDy test eval 2026-11-16T23:46:08+08:00 ===
+[base] all=0.3313985 v1=0.3311715 v2=0.3316256
+[pick] cp    k=128 tau=0.1 g1=0.5 g2=0.0 v1=0.3483899 all=0.3482819
+[pick] dr    k=512 tau=0.1 g1=0.0 g2=40.0 v1=0.4018909 all=0.4021190
+[pick] both  k=256 tau=0.1 g1=5.0 g2=10.0 v1=0.4134672 all=0.4135827
+[pick] pure  k=128 tau=0.1 g1=0.0 g2=0.0 v1=0.4044713 all=0.4047625
+[ranks] results/local/dclean_full/TeRDy_test_ranks.npz (4 arms x 504718 queries)
+[out] results/local/dclean_full/TeRDy_test.json
+CLEAN_EVAL_DONE 2026-11-16 23:48:26 elapsed=1.8 min
+[evidence k=128 tau=0.1] all=0.404762 v1=0.404471 v2=0.405054
+[evidence k=256 tau=0.1] all=0.402736 v1=0.402458 v2=0.403013
+[evidence k=512 tau=0.1] all=0.402184 v1=0.401806 v2=0.402562
+[out] results/local/dclean_full/TeRDy_test_pure.json
+=== TeRDy test done 2026-11-16T23:49:27+08:00 ===
+overlay          30G  5.1G   25G  17% /
+DCF_TEARDY_DONE 2026-11-16T23:49:27+08:00
+=== TCE valid scan 2026-11-16T23:49:27+08:00 ===
+  [scan] 4616330/4616330 facts (648s, 7119 store-facts/s)
+[scan] done in 648.5s | 3520.5 M pairs/s | 7119 store-facts/s (full query set per pass)
+[cache] work/dcf_TCE_valid_nb.npz sim=(494544, 512) val=(494544, 512)
+[stop] base MRR=0.210686 -> work/dcf_TCE_valid_scan.base.npz
+=== TCE valid eval 2026-11-17T00:04:36+08:00 ===
+  [chunk] 494544/494544 (1456s)
+[base] all=0.2106860 v1=0.2103437 v2=0.2110284
+[pick] cp    k=128 tau=0.1 g1=2.0 g2=0.0 v1=0.2204008 all=0.2204148
+[pick] dr    k=128 tau=0.1 g1=0.0 g2=10.0 v1=0.3817458 all=0.3826330
+[pick] both  k=128 tau=0.1 g1=5.0 g2=40.0 v1=0.3879206 all=0.3887774
+[pick] pure  k=128 tau=0.1 g1=0.0 g2=0.0 v1=0.3871425 all=0.3881155
+[out] results/local/dclean_full/TCE_valid.json
+CLEAN_EVAL_DONE 2026-11-17 00:29:20 elapsed=24.3 min
+=== TCE valid done 2026-11-17T00:29:22+08:00 ===
+overlay          30G  5.1G   25G  17% /
+=== TCE test scan 2026-11-17T00:29:22+08:00 ===
+  [scan] 4616330/4616330 facts (660s, 6991 store-facts/s)
+[scan] done in 660.3s | 3528.6 M pairs/s | 6991 store-facts/s (full query set per pass)
+[cache] work/dcf_TCE_test_nb.npz sim=(504718, 512) val=(504718, 512)
+[stop] base MRR=0.216996 -> work/dcf_TCE_test_scan.base.npz
+=== TCE test eval 2026-11-17T00:44:43+08:00 ===
+[base] all=0.2169961 v1=0.2170255 v2=0.2169667
+[pick] cp    k=128 tau=0.1 g1=2.0 g2=0.0 v1=0.2265833 all=0.2264816
+[pick] dr    k=128 tau=0.1 g1=0.0 g2=10.0 v1=0.4038574 all=0.4041445
+[pick] both  k=128 tau=0.1 g1=5.0 g2=40.0 v1=0.4104152 all=0.4105798
+[pick] pure  k=128 tau=0.1 g1=0.0 g2=0.0 v1=0.4078870 all=0.4080622
+[ranks] results/local/dclean_full/TCE_test_ranks.npz (4 arms x 504718 queries)
+[out] results/local/dclean_full/TCE_test.json
+CLEAN_EVAL_DONE 2026-11-17 00:46:43 elapsed=1.5 min
+[evidence k=128 tau=0.1] all=0.408062 v1=0.407887 v2=0.408237
+[evidence k=256 tau=0.1] all=0.406124 v1=0.406016 v2=0.406232
+[evidence k=512 tau=0.1] all=0.404150 v1=0.404057 v2=0.404243
+[out] results/local/dclean_full/TCE_test_pure.json
+=== TCE test done 2026-11-17T00:47:39+08:00 ===
+overlay          30G  6.0G   25G  20% /
+DCF_DONE 2026-11-17T00:47:39+08:00

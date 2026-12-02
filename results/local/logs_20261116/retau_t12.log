@@ -1,0 +1,61 @@
+[cache] work/rt1_s0_valid_nb.npz sim=(10688, 512) val=(10688, 512)
+[stop] base MRR=0.449821 -> work/rt1_s0_valid_scan.base.npz
+=== tau=1 seed 0 valid 2026-11-16T01:47:17+08:00 ===
+[base] all=0.4498214 v1=0.4425825 v2=0.4570603
+[pick] both  k=256 tau=0.05 g1=1.0 g2=3.0 v1=0.5351132 all=0.5419396
+=== tau=1 seed 0 test 2026-11-16T01:47:52+08:00 ===
+[base] all=0.4654686 v1=0.4747762 v2=0.4561610
+[pick] both  k=256 tau=0.05 g1=1.0 g2=3.0 v1=0.5761243 all=0.5673193
+=== tau=1 cp-off seed 0 k=256 tau=0.050000 g2=3.000000 2026-11-16T01:48:03+08:00 ===
+[pick] dr    k=256 tau=0.05 g1=0.0 g2=3.0 v1=0.5565850 all=0.5500529
+[cache] work/rt1_s1_valid_nb.npz sim=(10688, 512) val=(10688, 512)
+[stop] base MRR=0.450168 -> work/rt1_s1_valid_scan.base.npz
+=== tau=1 seed 1 valid 2026-11-16T01:49:23+08:00 ===
+[base] all=0.4501683 v1=0.4422298 v2=0.4581068
+[pick] both  k=256 tau=0.05 g1=1.0 g2=3.0 v1=0.5365175 all=0.5435270
+=== tau=1 seed 1 test 2026-11-16T01:50:00+08:00 ===
+[base] all=0.4704395 v1=0.4812716 v2=0.4596073
+[pick] both  k=256 tau=0.05 g1=1.0 g2=3.0 v1=0.5788532 all=0.5691467
+=== tau=1 cp-off seed 1 k=256 tau=0.050000 g2=3.000000 2026-11-16T01:50:13+08:00 ===
+[pick] dr    k=256 tau=0.05 g1=0.0 g2=3.0 v1=0.5615424 all=0.5534821
+[cache] work/rt1_s2_valid_nb.npz sim=(10688, 512) val=(10688, 512)
+[stop] base MRR=0.451287 -> work/rt1_s2_valid_scan.base.npz
+=== tau=1 seed 2 valid 2026-11-16T01:51:35+08:00 ===
+[base] all=0.4512875 v1=0.4402884 v2=0.4622866
+[pick] both  k=256 tau=0.05 g1=1.0 g2=3.0 v1=0.5361698 all=0.5435329
+=== tau=1 seed 2 test 2026-11-16T01:52:11+08:00 ===
+[base] all=0.4653785 v1=0.4750300 v2=0.4557270
+[pick] both  k=256 tau=0.05 g1=1.0 g2=3.0 v1=0.5773642 all=0.5685156
+=== tau=1 cp-off seed 2 k=256 tau=0.050000 g2=3.000000 2026-11-16T01:52:23+08:00 ===
+[pick] dr    k=256 tau=0.05 g1=0.0 g2=3.0 v1=0.5605826 all=0.5518945
+[cache] work/rt2_s0_valid_nb.npz sim=(10688, 512) val=(10688, 512)
+[stop] base MRR=0.449821 -> work/rt2_s0_valid_scan.base.npz
+=== tau=2 seed 0 valid 2026-11-16T01:53:44+08:00 ===
+[base] all=0.4498214 v1=0.4425825 v2=0.4570603
+[pick] both  k=256 tau=0.05 g1=2.0 g2=3.0 v1=0.5336380 all=0.5418347
+=== tau=2 seed 0 test 2026-11-16T01:54:19+08:00 ===
+[base] all=0.4654686 v1=0.4747762 v2=0.4561610
+[pick] both  k=256 tau=0.05 g1=2.0 g2=3.0 v1=0.5756884 all=0.5670105
+=== tau=2 cp-off seed 0 k=256 tau=0.050000 g2=3.000000 2026-11-16T01:54:31+08:00 ===
+[pick] dr    k=256 tau=0.05 g1=0.0 g2=3.0 v1=0.5565850 all=0.5500529
+[cache] work/rt2_s1_valid_nb.npz sim=(10688, 512) val=(10688, 512)
+[stop] base MRR=0.450168 -> work/rt2_s1_valid_scan.base.npz
+=== tau=2 seed 1 valid 2026-11-16T01:55:50+08:00 ===
+[base] all=0.4501683 v1=0.4422298 v2=0.4581068
+[pick] both  k=256 tau=0.05 g1=2.0 g2=3.0 v1=0.5345934 all=0.5434360
+=== tau=2 seed 1 test 2026-11-16T01:56:26+08:00 ===
+[base] all=0.4704395 v1=0.4812716 v2=0.4596073
+[pick] both  k=256 tau=0.05 g1=2.0 g2=3.0 v1=0.5798188 all=0.5688966
+=== tau=2 cp-off seed 1 k=256 tau=0.050000 g2=3.000000 2026-11-16T01:56:38+08:00 ===
+[pick] dr    k=256 tau=0.05 g1=0.0 g2=3.0 v1=0.5615424 all=0.5534821
+[cache] work/rt2_s2_valid_nb.npz sim=(10688, 512) val=(10688, 512)
+[stop] base MRR=0.451287 -> work/rt2_s2_valid_scan.base.npz
+=== tau=2 seed 2 valid 2026-11-16T01:57:58+08:00 ===
+[base] all=0.4512875 v1=0.4402884 v2=0.4622866
+[pick] both  k=256 tau=0.05 g1=2.0 g2=3.0 v1=0.5360770 all=0.5438437
+=== tau=2 seed 2 test 2026-11-16T01:58:37+08:00 ===
+[base] all=0.4653785 v1=0.4750300 v2=0.4557270
+[pick] both  k=256 tau=0.05 g1=2.0 g2=3.0 v1=0.5784531 all=0.5687762
+=== tau=2 cp-off seed 2 k=256 tau=0.050000 g2=3.000000 2026-11-16T01:58:50+08:00 ===
+[pick] dr    k=256 tau=0.05 g1=0.0 g2=3.0 v1=0.5605826 all=0.5518945
+RETAU_T12_DONE 2026-11-16T01:59:01+08:00

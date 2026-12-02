@@ -1,0 +1,50 @@
+{
+ "label": "GDELT_public/TeRDy/test",
+ "data": "data\\GDELT_public",
+ "split": "test",
+ "run": "runs\\teRDy_GDELT_public_seed0",
+ "backbone": "TeRDy",
+ "rank": 6000,
+ "n_q": 10688,
+ "q_stride": 64,
+ "filter": "test_filter.pickle via tkg_knn.filtered_ranks, both directions",
+ "nb": "work\\tie_gpub_TeRDy_nb.npz",
+ "cp": {
+  "tau": 30.0,
+  "beta": 64.0,
+  "mode": "std",
+  "norm": "rowsum"
+ },
+ "joint": {
+  "g1": 20.0,
+  "g2": 20.0
+ },
+ "backbone_mrr": {
+  "opt": 0.4654685899227587,
+  "avg": 0.4654685899227587,
+  "pes": 0.4654685899227587
+ },
+ "fused_mrr": {
+  "opt": 0.5631319320326603,
+  "avg": 0.5631319320326603,
+  "pes": 0.5631319320326603
+ },
+ "pure_by_spec": {
+  "256:0.05": {
+   "opt": 0.5545096397631523,
+   "avg": 0.5514181907139329,
+   "pes": 0.5502014520082437
+  },
+  "512:0.1": {
+   "opt": 0.5542564290728316,
+   "avg": 0.553237090420462,
+   "pes": 0.5527885523711669
+  }
+ },
+ "tie": {
+  "fused_total_ties_with_gold": 0,
+  "fused_max_ties_single_query": 0,
+  "pure_max_ties_single_query": 473
+ },
+ "elapsed_s": 1.5
+}

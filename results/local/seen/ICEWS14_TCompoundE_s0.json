@@ -1,0 +1,45 @@
+{
+  "dataset": "ICEWS14",
+  "split": "test",
+  "stride": 1,
+  "arm": "both",
+  "baseline": "backbone",
+  "k": null,
+  "tau": null,
+  "n_q": 8963,
+  "overall": {
+    "baseline": 0.6282465138949304,
+    "treatment": 0.6456057334783861,
+    "delta": 0.017359219583455765
+  },
+  "groups": [
+    {
+      "name": "all",
+      "n": 17926,
+      "baseline": 0.6282465138949304,
+      "treatment": 0.6456057334783861,
+      "delta": 0.017359219583455765,
+      "share_of_total_delta": 1.0
+    },
+    {
+      "name": "lookup_gold_in_train",
+      "n": 0
+    },
+    {
+      "name": "seen_srt_gold_not_in_train",
+      "n": 2708,
+      "baseline": 0.7096115831683469,
+      "treatment": 0.7241754014785885,
+      "delta": 0.01456381831024156,
+      "share_of_total_delta": 0.126739013817137
+    },
+    {
+      "name": "unseen_srt",
+      "n": 15218,
+      "baseline": 0.6137678302576316,
+      "treatment": 0.6316244835805974,
+      "delta": 0.01785665332296582,
+      "share_of_total_delta": 0.8732609861828629
+    }
+  ]
+}

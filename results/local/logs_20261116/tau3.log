@@ -1,0 +1,103 @@
+=== ICEWS14_TeRDy k=512 tau_dr=0.05 tau_cp=3 stride=1 2026-11-16T04:49:21+08:00 ===
+[cache] work/nb/t3_ICEWS14_TeRDy_valid.npz sim=(17882, 512) val=(17882, 512)
+[stop] base MRR=0.654118 -> work/nb/t3_ICEWS14_TeRDy_valid_scan.base.npz
+[pick] cp    k=512 tau=0.05 g1=0.5 g2=0.0 v1=0.5451967 all=0.5470488
+[pick] dr    k=512 tau=0.05 g1=0.0 g2=1.0 v1=0.6558628 all=0.6543363
+[pick] both  k=512 tau=0.05 g1=0.0 g2=1.0 v1=0.6558628 all=0.6543363
+[pick] pure  k=512 tau=0.05 g1=0.0 g2=0.0 v1=0.6336199 all=0.6316279
+[out] results/local/tau3/ICEWS14_TeRDy_valid.json
+CLEAN_EVAL_DONE 2026-11-16 04:51:50 elapsed=1.7 min
+[cache] work/nb/t3_ICEWS14_TeRDy_test.npz sim=(17926, 512) val=(17926, 512)
+[stop] base MRR=0.646554 -> work/nb/t3_ICEWS14_TeRDy_test_scan.base.npz
+[pick] dr    k=512 tau=0.05 g1=0.0 g2=1.0 v1=0.6490297 all=0.6477351
+[pick] both  k=512 tau=0.05 g1=0.0 g2=1.0 v1=0.6490297 all=0.6477351
+[pick] pure  k=512 tau=0.05 g1=0.0 g2=0.0 v1=0.6263047 all=0.6255777
+[ranks] results/local/tau3/ICEWS14_TeRDy_test_ranks.npz (4 arms x 17926 queries)
+[out] results/local/tau3/ICEWS14_TeRDy_test.json
+CLEAN_EVAL_DONE 2026-11-16 04:52:49 elapsed=0.2 min
+=== ICEWS14_TCompoundE k=256 tau_dr=0.05 tau_cp=3 stride=1 2026-11-16T04:52:50+08:00 ===
+[cache] work/nb/t3_ICEWS14_TCompoundE_valid.npz sim=(17882, 256) val=(17882, 256)
+[stop] base MRR=0.634918 -> work/nb/t3_ICEWS14_TCompoundE_valid_scan.base.npz
+[pick] cp    k=256 tau=0.05 g1=0.5 g2=0.0 v1=0.5455375 all=0.5473213
+[pick] dr    k=256 tau=0.05 g1=0.0 g2=1.0 v1=0.6487812 all=0.6487671
+[pick] both  k=256 tau=0.05 g1=0.5 g2=20.0 v1=0.6517918 all=0.6512680
+[pick] pure  k=256 tau=0.05 g1=0.0 g2=0.0 v1=0.6455310 all=0.6461347
+[out] results/local/tau3/ICEWS14_TCompoundE_valid.json
+CLEAN_EVAL_DONE 2026-11-16 04:55:13 elapsed=1.7 min
+[cache] work/nb/t3_ICEWS14_TCompoundE_test.npz sim=(17926, 256) val=(17926, 256)
+[stop] base MRR=0.628247 -> work/nb/t3_ICEWS14_TCompoundE_test_scan.base.npz
+[pick] dr    k=256 tau=0.05 g1=0.0 g2=1.0 v1=0.6461778 all=0.6428736
+[pick] both  k=256 tau=0.05 g1=0.5 g2=20.0 v1=0.6452671 all=0.6426491
+[pick] pure  k=256 tau=0.05 g1=0.0 g2=0.0 v1=0.6420999 all=0.6395339
+[ranks] results/local/tau3/ICEWS14_TCompoundE_test_ranks.npz (4 arms x 17926 queries)
+[out] results/local/tau3/ICEWS14_TCompoundE_test.json
+CLEAN_EVAL_DONE 2026-11-16 04:56:05 elapsed=0.2 min
+=== ICEWS05-15_TeRDy k=512 tau_dr=0.1 tau_cp=3 stride=1 2026-11-16T04:56:06+08:00 ===
+[cache] work/nb/t3_ICEWS05-15_TeRDy_valid.npz sim=(92550, 512) val=(92550, 512)
+[stop] base MRR=0.696101 -> work/nb/t3_ICEWS05-15_TeRDy_valid_scan.base.npz
+[pick] cp    k=512 tau=0.1 g1=0.5 g2=0.0 v1=0.5886730 all=0.5880539
+[pick] dr    k=512 tau=0.1 g1=0.0 g2=1.0 v1=0.7004925 all=0.7002825
+[pick] both  k=512 tau=0.1 g1=0.0 g2=1.0 v1=0.7004925 all=0.7002825
+[pick] pure  k=512 tau=0.1 g1=0.0 g2=0.0 v1=0.6619389 all=0.6604767
+[out] results/local/tau3/ICEWS05-15_TeRDy_valid.json
+CLEAN_EVAL_DONE 2026-11-16 05:13:30 elapsed=11.7 min
+[cache] work/nb/t3_ICEWS05-15_TeRDy_test.npz sim=(92184, 512) val=(92184, 512)
+[stop] base MRR=0.697920 -> work/nb/t3_ICEWS05-15_TeRDy_test_scan.base.npz
+[pick] dr    k=512 tau=0.1 g1=0.0 g2=1.0 v1=0.7020140 all=0.7015984
+[pick] both  k=512 tau=0.1 g1=0.0 g2=1.0 v1=0.7020140 all=0.7015984
+[pick] pure  k=512 tau=0.1 g1=0.0 g2=0.0 v1=0.6627879 all=0.6617816
+[ranks] results/local/tau3/ICEWS05-15_TeRDy_test_ranks.npz (4 arms x 92184 queries)
+[out] results/local/tau3/ICEWS05-15_TeRDy_test.json
+CLEAN_EVAL_DONE 2026-11-16 05:20:18 elapsed=1.2 min
+=== ICEWS05-15_TCompoundE k=256 tau_dr=0.05 tau_cp=3 stride=1 2026-11-16T05:20:19+08:00 ===
+[cache] work/nb/t3_ICEWS05-15_TCompoundE_valid.npz sim=(92550, 256) val=(92550, 256)
+[stop] base MRR=0.656901 -> work/nb/t3_ICEWS05-15_TCompoundE_valid_scan.base.npz
+[pick] cp    k=256 tau=0.05 g1=0.5 g2=0.0 v1=0.5851434 all=0.5846368
+[pick] dr    k=256 tau=0.05 g1=0.0 g2=3.0 v1=0.6856112 all=0.6843147
+[pick] both  k=256 tau=0.05 g1=0.5 g2=20.0 v1=0.6955349 all=0.6939678
+[pick] pure  k=256 tau=0.05 g1=0.0 g2=0.0 v1=0.6842252 all=0.6828845
+[out] results/local/tau3/ICEWS05-15_TCompoundE_valid.json
+CLEAN_EVAL_DONE 2026-11-16 05:36:10 elapsed=11.5 min
+[cache] work/nb/t3_ICEWS05-15_TCompoundE_test.npz sim=(92184, 256) val=(92184, 256)
+[stop] base MRR=0.658595 -> work/nb/t3_ICEWS05-15_TCompoundE_test_scan.base.npz
+[pick] dr    k=256 tau=0.05 g1=0.0 g2=3.0 v1=0.6877881 all=0.6853497
+[pick] both  k=256 tau=0.05 g1=0.5 g2=20.0 v1=0.6945249 all=0.6938040
+[pick] pure  k=256 tau=0.05 g1=0.0 g2=0.0 v1=0.6849890 all=0.6828993
+[ranks] results/local/tau3/ICEWS05-15_TCompoundE_test_ranks.npz (4 arms x 92184 queries)
+[out] results/local/tau3/ICEWS05-15_TCompoundE_test.json
+CLEAN_EVAL_DONE 2026-11-16 05:41:57 elapsed=1.4 min
+=== GDELT_TeRDy k=256 tau_dr=0.1 tau_cp=3 stride=16 2026-11-16T05:41:57+08:00 ===
+[cache] work/nb/t3_GDELT_TeRDy_valid.npz sim=(30910, 256) val=(30910, 256)
+[stop] base MRR=0.314046 -> work/nb/t3_GDELT_TeRDy_valid_scan.base.npz
+[pick] cp    k=256 tau=0.1 g1=0.5 g2=0.0 v1=0.3400865 all=0.3377737
+[pick] dr    k=256 tau=0.1 g1=0.0 g2=160.0 v1=0.3798522 all=0.3805732
+[pick] both  k=256 tau=0.1 g1=1.0 g2=3.0 v1=0.3955692 all=0.3951807
+[pick] pure  k=256 tau=0.1 g1=0.0 g2=0.0 v1=0.3827994 all=0.3835065
+[out] results/local/tau3/GDELT_TeRDy_valid.json
+CLEAN_EVAL_DONE 2026-11-16 05:45:03 elapsed=0.7 min
+[cache] work/nb/t3_GDELT_TeRDy_test.npz sim=(31546, 256) val=(31546, 256)
+[stop] base MRR=0.327602 -> work/nb/t3_GDELT_TeRDy_test_scan.base.npz
+[pick] dr    k=256 tau=0.1 g1=0.0 g2=160.0 v1=0.3936507 all=0.3952729
+[pick] both  k=256 tau=0.1 g1=1.0 g2=3.0 v1=0.4054075 all=0.4092861
+[pick] pure  k=256 tau=0.1 g1=0.0 g2=0.0 v1=0.3958049 all=0.3974192
+[ranks] results/local/tau3/GDELT_TeRDy_test_ranks.npz (4 arms x 31546 queries)
+[out] results/local/tau3/GDELT_TeRDy_test.json
+CLEAN_EVAL_DONE 2026-11-16 05:47:37 elapsed=0.1 min
+=== GDELT_TCompoundE k=128 tau_dr=0.1 tau_cp=3 stride=16 2026-11-16T05:47:38+08:00 ===
+[cache] work/nb/t3_GDELT_TCompoundE_valid.npz sim=(30910, 128) val=(30910, 128)
+[stop] base MRR=0.214555 -> work/nb/t3_GDELT_TCompoundE_valid_scan.base.npz
+[pick] cp    k=128 tau=0.1 g1=1.0 g2=0.0 v1=0.2509026 all=0.2549592
+[pick] dr    k=128 tau=0.1 g1=0.0 g2=8.0 v1=0.3822791 all=0.3829824
+[pick] both  k=128 tau=0.1 g1=12.0 g2=80.0 v1=0.3950519 all=0.3964111
+[pick] pure  k=128 tau=0.1 g1=0.0 g2=0.0 v1=0.3862909 all=0.3881698
+[out] results/local/tau3/GDELT_TCompoundE_valid.json
+CLEAN_EVAL_DONE 2026-11-16 05:49:22 elapsed=0.7 min
+[cache] work/nb/t3_GDELT_TCompoundE_test.npz sim=(31546, 128) val=(31546, 128)
+[stop] base MRR=0.216765 -> work/nb/t3_GDELT_TCompoundE_test_scan.base.npz
+[pick] dr    k=128 tau=0.1 g1=0.0 g2=8.0 v1=0.3964378 all=0.3994130
+[pick] both  k=128 tau=0.1 g1=12.0 g2=80.0 v1=0.4098600 all=0.4128888
+[pick] pure  k=128 tau=0.1 g1=0.0 g2=0.0 v1=0.4011774 all=0.4029184
+[ranks] results/local/tau3/GDELT_TCompoundE_test_ranks.npz (4 arms x 31546 queries)
+[out] results/local/tau3/GDELT_TCompoundE_test.json
+CLEAN_EVAL_DONE 2026-11-16 05:50:36 elapsed=0.1 min
+TAU3_DONE 2026-11-16T05:50:37+08:00

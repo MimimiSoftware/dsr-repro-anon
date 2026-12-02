@@ -1,0 +1,31 @@
+{
+ "combo": "ICEWS05-15/TCompoundE",
+ "seed": "s2",
+ "n_q": 92184,
+ "buckets": {
+  "cp_empty": {
+   "n": 574,
+   "cp": 0.319435,
+   "dr": 0.335532,
+   "both": 0.335532,
+   "both_minus_dr": 0.0,
+   "share": 0.0062
+  },
+  "agree": {
+   "n": 39223,
+   "cp": 0.774763,
+   "dr": 0.784284,
+   "both": 0.794307,
+   "both_minus_dr": 0.010023,
+   "share": 0.4255
+  },
+  "conflict": {
+   "n": 52387,
+   "cp": 0.604142,
+   "dr": 0.614155,
+   "both": 0.622112,
+   "both_minus_dr": 0.007957,
+   "share": 0.5683
+  }
+ }
+}

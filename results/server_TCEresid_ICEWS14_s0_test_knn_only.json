@@ -1,0 +1,15 @@
+{
+  "dataset": "ICEWS14",
+  "split": "test",
+  "q_stride": 1,
+  "shuffle_values": false,
+  "evidence_only": [
+    {
+      "k": 256,
+      "tau": 0.05,
+      "all": 0.6401748165537683,
+      "v1": 0.6423634944833889,
+      "v2": 0.6379866269503256
+    }
+  ]
+}

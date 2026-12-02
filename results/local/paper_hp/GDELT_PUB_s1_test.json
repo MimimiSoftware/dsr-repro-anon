@@ -1,0 +1,36 @@
+{
+  "run": "runs/tcompounde_paper_GDELTpub_seed1",
+  "dataset": "GDELT",
+  "model": "TCompoundE",
+  "rank": 6000,
+  "hp": {
+    "rank": 6000,
+    "lr": 0.35,
+    "batch": 2000,
+    "emb": 0.001,
+    "time": 0.001,
+    "freq": 0.0
+  },
+  "seed": 1,
+  "split": "test",
+  "n_facts": 341961,
+  "n_directions": 683922,
+  "ckpt": "best.pt",
+  "ckpt_sha256": "ff31cc1d9256227b3fec23cda481364bf094b5f0b03828099903a1b071e52d06",
+  "filters": {
+    "test_filter": {
+      "mrr": 0.4330105954959461,
+      "h1": 0.3467559166103737,
+      "h3": 0.47004482967355926,
+      "h10": 0.5952403929103026,
+      "mean_rank": 46.47788490500378
+    },
+    "to_skip": {
+      "mrr": 0.4330105954959461,
+      "h1": 0.3467559166103737,
+      "h3": 0.47004482967355926,
+      "h10": 0.5952403929103026,
+      "mean_rank": 46.47788490500378
+    }
+  }
+}

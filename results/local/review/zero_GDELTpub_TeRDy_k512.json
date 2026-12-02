@@ -1,0 +1,12 @@
+{
+ "label": "GDELT_public",
+ "data": "data\\GDELT_public",
+ "split": "test",
+ "n_q": 10688,
+ "k": 512,
+ "q_stride": 64,
+ "nb": "work\\tie_gpub_TeRDy_nb.npz",
+ "zero_vote": 712,
+ "zero_vote_rate": 0.06661676646706587,
+ "coverage_rate": 0.9333832335329342
+}

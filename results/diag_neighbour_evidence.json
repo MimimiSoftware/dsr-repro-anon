@@ -1,0 +1,13 @@
+{
+  "n_queries": 17882,
+  "backbone_mrr": 0.4925970471490874,
+  "top1_wrong_fraction": 0.6389665585504977,
+  "auc_gold_vs_random": 0.5509100212942014,
+  "auc_gold_vs_top1": 0.44625645601937247,
+  "auc_gold_vs_top1_wrong_only": 0.36421036388184713,
+  "gold_ev_beats_top1_frac": 0.1457890616262163,
+  "gold_ev_beats_top1_frac_wrong": 0.22816383686329425,
+  "gold_ev_zero_frac": 0.5804160608433061,
+  "mean_ev_gold": 0.017456039912021864,
+  "mean_ev_top1": 0.02181161545929697
+}

@@ -1,0 +1,36 @@
+
+$ /usr/local/bin/python /root/knn/knn_bundle/code/knn/dense_knn_stream.py --data data/ICEWS14 --runtime code/backbone --run runs/TeRDy_ICEWS14_seed0 --split valid --k 512 --tau 0.05 --cache work/nb_ICEWS14_seed0_valid_m512.npz --out work/base_ICEWS14_seed0_valid --stop_after_cache
+[keys] queries (17882, 6000) (4.4s)
+  [scan] 20000/145652 facts (32s)
+  [scan] 120000/145652 facts (167s)
+[scan] done in 207.0s
+[stop] base MRR=0.657066 -> work/base_ICEWS14_seed0_valid.base.npz
+
+$ /usr/local/bin/python /root/knn/knn_bundle/code/knn/score_from_nb.py --data data/ICEWS14 --split valid --base work/base_ICEWS14_seed0_valid.base.npz --nb work/nb_ICEWS14_seed0_valid_m512.npz --configs 256:0.05 --lams 0.02,0.05,0.1,0.2,0.3,0.5 --out work/score_ICEWS14_seed0_valid.json
+[nb] (17882, 512) sorted, top1 mean=0.7340
+  [chunk] 4000/17882 (7s)
+  [chunk] 8000/17882 (14s)
+  [chunk] 12000/17882 (22s)
+  [chunk] 16000/17882 (29s)
+  [chunk] 17882/17882 (32s)
+[base] all=0.657066 v1=0.656845 v2=0.657287
+  k=256 tau=0.05 ev=0.6320 lam*=0.2 v1=0.659470 v2=0.657807 dV1=+0.002625 dV2=+0.000520
+
+$ /usr/local/bin/python /root/knn/knn_bundle/code/knn/dense_knn_stream.py --data data/ICEWS14 --runtime code/backbone --run runs/TeRDy_ICEWS14_seed0 --split test --k 512 --tau 0.05 --cache work/nb_ICEWS14_seed0_test_m512.npz --out work/base_ICEWS14_seed0_test --stop_after_cache
+[keys] queries (17926, 6000) (4.2s)
+  [scan] 20000/145652 facts (33s)
+  [scan] 120000/145652 facts (169s)
+[scan] done in 201.9s
+[stop] base MRR=0.646554 -> work/base_ICEWS14_seed0_test.base.npz
+
+$ /usr/local/bin/python /root/knn/knn_bundle/code/knn/score_from_nb.py --data data/ICEWS14 --split test --base work/base_ICEWS14_seed0_test.base.npz --nb work/nb_ICEWS14_seed0_test_m512.npz --configs 256:0.05 --lams 0.2 --out work/score_ICEWS14_seed0_test.json --dump_ranks 256:0.05:0.2
+[nb] (17926, 512) sorted, top1 mean=0.7337
+[dump] will save ranks for k=256 tau=0.05 lam=0.2
+  [chunk] 4000/17926 (1s)
+  [chunk] 8000/17926 (3s)
+  [chunk] 12000/17926 (4s)
+  [chunk] 16000/17926 (6s)
+  [chunk] 17926/17926 (6s)
+[dump] work/score_ICEWS14_seed0_test_ranks.npz
+[base] all=0.646554 v1=0.649570 v2=0.643538
+  k=256 tau=0.05 ev=0.6241 lam*=0.2 v1=0.651402 v2=0.645439 dV1=+0.001832 dV2=+0.001902

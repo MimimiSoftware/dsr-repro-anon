@@ -1,0 +1,36 @@
+{
+  "run": "runs/tntcomplex_ICEWS05-15_seed0",
+  "dataset": "ICEWS05-15",
+  "model": "TNTComplEx",
+  "rank": 8000,
+  "hp": {
+    "rank": 8000,
+    "lr": 0.08,
+    "batch": 6000,
+    "emb": 0.002,
+    "time": 0.1,
+    "freq": 0.0
+  },
+  "seed": 0,
+  "split": "test",
+  "n_facts": 46092,
+  "n_directions": 92184,
+  "ckpt": "best.pt",
+  "ckpt_sha256": "b982fa7ce03b0f33ed16eecd737486be1bb29c4ff8a1823d0f55cca966e25c3e",
+  "filters": {
+    "test_filter": {
+      "mrr": 0.6818786098657152,
+      "h1": 0.6001258352859499,
+      "h3": 0.7331532586999914,
+      "h10": 0.8314566519135642,
+      "mean_rank": 104.57145491625445
+    },
+    "to_skip": {
+      "mrr": 0.6818786098657152,
+      "h1": 0.6001258352859499,
+      "h3": 0.7331532586999914,
+      "h10": 0.8314566519135642,
+      "mean_rank": 104.57145491625445
+    }
+  }
+}

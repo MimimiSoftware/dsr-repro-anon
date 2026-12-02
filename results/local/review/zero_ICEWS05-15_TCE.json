@@ -1,0 +1,12 @@
+{
+ "label": "ICEWS05-15",
+ "data": "data\\ICEWS05-15",
+ "split": "test",
+ "n_q": 92184,
+ "k": 256,
+ "q_stride": 1,
+ "nb": "work\\tie515_TCE_nb.npz",
+ "zero_vote": 8169,
+ "zero_vote_rate": 0.0886162457693309,
+ "coverage_rate": 0.9113837542306691
+}

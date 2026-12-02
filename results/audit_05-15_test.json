@@ -1,0 +1,17 @@
+{
+  "data": "ICEWS05-15",
+  "split": "test",
+  "run": "runs/TeRDy_ICEWS05-15_seed0",
+  "k": 512,
+  "tau": 0.1,
+  "lam": 0.2,
+  "n_sample": 100,
+  "mrr_base_ours": 0.7052854288266727,
+  "mrr_fused_ours": 0.7137949753461256,
+  "base_exact": 1.0,
+  "fused_exact": 1.0,
+  "base_mean_abs_diff": 0.0,
+  "fused_mean_abs_diff": 0.0,
+  "mrr_base_pipeline": 0.7052854288266727,
+  "mrr_fused_pipeline": 0.7137949753461256
+}

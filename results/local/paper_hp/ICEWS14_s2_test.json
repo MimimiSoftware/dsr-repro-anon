@@ -1,0 +1,36 @@
+{
+  "run": "runs/tcompounde_paper_ICEWS14_seed2",
+  "dataset": "ICEWS14",
+  "model": "TCompoundE",
+  "rank": 6000,
+  "hp": {
+    "rank": 6000,
+    "lr": 0.01,
+    "batch": 4000,
+    "emb": 0.01,
+    "time": 0.01,
+    "freq": 0.0
+  },
+  "seed": 2,
+  "split": "test",
+  "n_facts": 8963,
+  "n_directions": 17926,
+  "ckpt": "best.pt",
+  "ckpt_sha256": "43a01ca00f5d747699530937c7e4d73ec5affc9c7ed502a49090c659a8482521",
+  "filters": {
+    "test_filter": {
+      "mrr": 0.6436494115893636,
+      "h1": 0.561698092156644,
+      "h3": 0.6929041615530515,
+      "h10": 0.7936516791252929,
+      "mean_rank": 144.18743724199487
+    },
+    "to_skip": {
+      "mrr": 0.6436494115893636,
+      "h1": 0.561698092156644,
+      "h3": 0.6929041615530515,
+      "h10": 0.7936516791252929,
+      "mean_rank": 144.18743724199487
+    }
+  }
+}

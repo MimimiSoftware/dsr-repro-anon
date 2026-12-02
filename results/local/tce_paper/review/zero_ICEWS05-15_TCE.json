@@ -1,0 +1,12 @@
+{
+ "label": "ICEWS05-15_TCompoundE",
+ "data": "data/ICEWS05-15",
+ "split": "test",
+ "n_q": 92184,
+ "k": 128,
+ "q_stride": 1,
+ "nb": "work/rv_ICEWS05-15_test_nb.npz",
+ "zero_vote": 15180,
+ "zero_vote_rate": 0.16467065868263472,
+ "coverage_rate": 0.8353293413173652
+}

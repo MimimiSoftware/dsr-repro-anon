@@ -1,0 +1,79 @@
+=== scan 0 valid 2026-11-16T01:28:02+08:00 ===
+[scan] done in 56.4s | 1037.4 M pairs/s | 97066 store-facts/s (full query set per pass)
+[cache] work/retau_s0_valid_nb.npz sim=(10688, 512) val=(10688, 512)
+[stop] base MRR=0.449821 -> work/retau_s0_valid_scan.base.npz
+=== eval 0 valid tau=3 2026-11-16T01:29:11+08:00 ===
+[pick] cp    k=256 tau=0.05 g1=0.5 g2=0.0 v1=0.4627103 all=0.4721823
+[pick] dr    k=512 tau=0.1 g1=0.0 g2=8.0 v1=0.5197581 all=0.5271616
+[pick] both  k=256 tau=0.05 g1=2.0 g2=3.0 v1=0.5337434 all=0.5426321
+[pick] pure  k=256 tau=0.05 g1=0.0 g2=0.0 v1=0.5209811 all=0.5291664
+[out] results/local/retau/retau_s0_valid.json
+CLEAN_EVAL_DONE 2026-11-16 01:29:46 elapsed=0.5 min
+=== scan 0 test 2026-11-16T01:29:47+08:00 ===
+[scan] done in 56.7s | 1031.3 M pairs/s | 96496 store-facts/s (full query set per pass)
+[cache] work/retau_s0_test_nb.npz sim=(10688, 512) val=(10688, 512)
+[stop] base MRR=0.465469 -> work/retau_s0_test_scan.base.npz
+=== eval 0 test tau=3 2026-11-16T01:30:58+08:00 ===
+[pick] dr    k=512 tau=0.1 g1=0.0 g2=8.0 v1=0.5574597 all=0.5514145
+[pick] both  k=256 tau=0.05 g1=2.0 g2=3.0 v1=0.5785574 all=0.5694903
+[pick] pure  k=256 tau=0.05 g1=0.0 g2=0.0 v1=0.5622585 all=0.5545557
+[ranks] results/local/retau/retau_s0_test_ranks.npz (4 arms x 10688 queries)
+[out] results/local/retau/retau_s0_test.json
+CLEAN_EVAL_DONE 2026-11-16 01:31:08 elapsed=0.0 min
+=== cp-off seed 0 joint k=256 tau=0.050000 g2=3.000000 2026-11-16T01:31:09+08:00 ===
+[pick] dr    k=256 tau=0.05 g1=0.0 g2=3.0 v1=0.5565850 all=0.5500529
+[out] results/local/retau/retau_s0_cpoff.json
+CLEAN_EVAL_DONE 2026-11-16 01:31:18 elapsed=0.0 min
+=== scan 1 valid 2026-11-16T01:31:19+08:00 ===
+[scan] done in 56.6s | 1032.5 M pairs/s | 96599 store-facts/s (full query set per pass)
+[cache] work/retau_s1_valid_nb.npz sim=(10688, 512) val=(10688, 512)
+[stop] base MRR=0.450168 -> work/retau_s1_valid_scan.base.npz
+=== eval 1 valid tau=3 2026-11-16T01:32:29+08:00 ===
+[pick] cp    k=256 tau=0.05 g1=0.5 g2=0.0 v1=0.4678992 all=0.4790823
+[pick] dr    k=512 tau=0.1 g1=0.0 g2=20.0 v1=0.5209761 all=0.5298239
+[pick] both  k=256 tau=0.05 g1=5.0 g2=8.0 v1=0.5348379 all=0.5435821
+[pick] pure  k=256 tau=0.05 g1=0.0 g2=0.0 v1=0.5203777 all=0.5291423
+[out] results/local/retau/retau_s1_valid.json
+CLEAN_EVAL_DONE 2026-11-16 01:33:03 elapsed=0.4 min
+=== scan 1 test 2026-11-16T01:33:04+08:00 ===
+[scan] done in 56.6s | 1033.3 M pairs/s | 96680 store-facts/s (full query set per pass)
+[cache] work/retau_s1_test_nb.npz sim=(10688, 512) val=(10688, 512)
+[stop] base MRR=0.470439 -> work/retau_s1_test_scan.base.npz
+=== eval 1 test tau=3 2026-11-16T01:34:14+08:00 ===
+[pick] dr    k=512 tau=0.1 g1=0.0 g2=20.0 v1=0.5629177 all=0.5545465
+[pick] both  k=256 tau=0.05 g1=5.0 g2=8.0 v1=0.5794742 all=0.5699300
+[pick] pure  k=256 tau=0.05 g1=0.0 g2=0.0 v1=0.5624994 all=0.5549071
+[ranks] results/local/retau/retau_s1_test_ranks.npz (4 arms x 10688 queries)
+[out] results/local/retau/retau_s1_test.json
+CLEAN_EVAL_DONE 2026-11-16 01:34:26 elapsed=0.0 min
+=== cp-off seed 1 joint k=256 tau=0.050000 g2=8.000000 2026-11-16T01:34:27+08:00 ===
+[pick] dr    k=256 tau=0.05 g1=0.0 g2=8.0 v1=0.5623827 all=0.5542514
+[out] results/local/retau/retau_s1_cpoff.json
+CLEAN_EVAL_DONE 2026-11-16 01:34:38 elapsed=0.0 min
+=== scan 2 valid 2026-11-16T01:34:39+08:00 ===
+[scan] done in 56.6s | 1033.0 M pairs/s | 96649 store-facts/s (full query set per pass)
+[cache] work/retau_s2_valid_nb.npz sim=(10688, 512) val=(10688, 512)
+[stop] base MRR=0.451287 -> work/retau_s2_valid_scan.base.npz
+=== eval 2 valid tau=3 2026-11-16T01:35:49+08:00 ===
+[pick] cp    k=256 tau=0.05 g1=0.5 g2=0.0 v1=0.4674442 all=0.4782037
+[pick] dr    k=512 tau=0.1 g1=0.0 g2=8.0 v1=0.5200866 all=0.5290370
+[pick] both  k=256 tau=0.05 g1=2.0 g2=3.0 v1=0.5346323 all=0.5435561
+[pick] pure  k=256 tau=0.05 g1=0.0 g2=0.0 v1=0.5210207 all=0.5290787
+[out] results/local/retau/retau_s2_valid.json
+CLEAN_EVAL_DONE 2026-11-16 01:36:24 elapsed=0.5 min
+=== scan 2 test 2026-11-16T01:36:25+08:00 ===
+[scan] done in 56.6s | 1033.1 M pairs/s | 96661 store-facts/s (full query set per pass)
+[cache] work/retau_s2_test_nb.npz sim=(10688, 512) val=(10688, 512)
+[stop] base MRR=0.465378 -> work/retau_s2_test_scan.base.npz
+=== eval 2 test tau=3 2026-11-16T01:37:35+08:00 ===
+[pick] dr    k=512 tau=0.1 g1=0.0 g2=8.0 v1=0.5600989 all=0.5529005
+[pick] both  k=256 tau=0.05 g1=2.0 g2=3.0 v1=0.5789004 all=0.5697683
+[pick] pure  k=256 tau=0.05 g1=0.0 g2=0.0 v1=0.5627143 all=0.5552598
+[ranks] results/local/retau/retau_s2_test_ranks.npz (4 arms x 10688 queries)
+[out] results/local/retau/retau_s2_test.json
+CLEAN_EVAL_DONE 2026-11-16 01:37:46 elapsed=0.0 min
+=== cp-off seed 2 joint k=256 tau=0.050000 g2=3.000000 2026-11-16T01:37:47+08:00 ===
+[pick] dr    k=256 tau=0.05 g1=0.0 g2=3.0 v1=0.5605826 all=0.5518945
+[out] results/local/retau/retau_s2_cpoff.json
+CLEAN_EVAL_DONE 2026-11-16 01:37:56 elapsed=0.0 min
+RETAU_DONE 2026-11-16T01:37:57+08:00

@@ -1,0 +1,44 @@
+{
+ "label": "ICEWS05-15/TCompoundE/test",
+ "data": "data\\ICEWS05-15",
+ "split": "test",
+ "run": "runs\\tcompounde_ICEWS05-15_seed0",
+ "backbone": "TCompoundE",
+ "rank": 2000,
+ "n_q": 92184,
+ "filter": "test_filter.pickle via tkg_knn.filtered_ranks, both directions",
+ "nb": "work\\tie515_TCE_nb.npz",
+ "cp": {
+  "tau": 30.0,
+  "beta": 64.0,
+  "mode": "std",
+  "norm": "rowsum"
+ },
+ "joint": {
+  "g1": 0.1,
+  "g2": 3.0
+ },
+ "backbone_mrr": {
+  "opt": 0.6585951605161686,
+  "avg": 0.658595160515264,
+  "pes": 0.6585951605143597
+ },
+ "fused_mrr": {
+  "opt": 0.6943808067245731,
+  "avg": 0.6943808067236702,
+  "pes": 0.6943808067227675
+ },
+ "pure_by_spec": {
+  "256:0.05": {
+   "opt": 0.6828992564586546,
+   "avg": 0.6802682948566668,
+   "pes": 0.6802398510656671
+  }
+ },
+ "tie": {
+  "fused_total_ties_with_gold": 4,
+  "fused_max_ties_single_query": 1,
+  "pure_max_ties_single_query": 10486
+ },
+ "elapsed_s": 60.4
+}

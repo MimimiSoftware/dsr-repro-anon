@@ -1,0 +1,75 @@
+{
+ "label": "CPISO_TEST",
+ "dataset": "GDELT_public",
+ "split": "test",
+ "backbone": "TeRDy",
+ "rank": 6000,
+ "n_q": 10688,
+ "q_stride": 64,
+ "run": "runs/teRDy_GDELT_public_seed0",
+ "protocol": {
+  "filter": "test_filter.pickle via tkg_knn.filtered_ranks, both directions",
+  "v1": "rng(0) permutation of facts, first n//2 (V1), duplicated rhs/lhs",
+  "selection": "per-arm argmax of V1 MRR; TEST re-uses the frozen pick",
+  "cp_tau": 30.0,
+  "cp_beta": 64.0,
+  "cp_mode": "std",
+  "cp_norm": "rowsum",
+  "shuffle_values": false
+ },
+ "base": {
+  "all": 0.46546858992275864,
+  "v1": 0.4747761871794947,
+  "v2": 0.4561609926660226
+ },
+ "arms": {
+  "both": [
+   {
+    "k": 256,
+    "tau": 0.05,
+    "g1": 20.0,
+    "g2": 0.0,
+    "all": 0.3465482348206103,
+    "v1": 0.353763947977163,
+    "v2": 0.33933252166405764
+   },
+   {
+    "k": 256,
+    "tau": 0.05,
+    "g1": 20.0,
+    "g2": 8.0,
+    "all": 0.5440994166296129,
+    "v1": 0.5516472046827977,
+    "v2": 0.536551628576428
+   },
+   {
+    "k": 256,
+    "tau": 0.05,
+    "g1": 20.0,
+    "g2": 20.0,
+    "all": 0.5631314722720125,
+    "v1": 0.5706207101435593,
+    "v2": 0.5556422344004658
+   },
+   {
+    "k": 256,
+    "tau": 0.05,
+    "g1": 20.0,
+    "g2": 40.0,
+    "all": 0.5613968050381636,
+    "v1": 0.5695712997352548,
+    "v2": 0.5532223103410723
+   }
+  ]
+ },
+ "picks": {
+  "both": {
+   "k": 256,
+   "tau": 0.05,
+   "g1": 20.0,
+   "g2": 20.0,
+   "v1": 0.5706207101435593,
+   "all": 0.5631314722720125
+  }
+ }
+}

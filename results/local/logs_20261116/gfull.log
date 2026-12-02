@@ -1,0 +1,109 @@
+=== seed0 valid scan 2026-11-16T14:07:48+08:00 ===
+  [scan] 5320000/5471370 facts (2763s, 1925 store-facts/s)
+  [scan] 5420000/5471370 facts (2814s, 1926 store-facts/s)
+[scan] done in 2841.9s | 1316.7 M pairs/s | 1925 store-facts/s (full query set per pass)
+[cache] work/gfull_s0_valid_nb.npz sim=(683922, 512) val=(683922, 512)
+[stop] base MRR=0.455067 -> work/gfull_s0_valid_scan.base.npz
+=== seed0 valid eval 2026-11-16T15:01:01+08:00 ===
+  [chunk] 679936/683922 (1730s)
+  [chunk] 681984/683922 (1736s)
+  [chunk] 683922/683922 (1740s)
+[base] all=0.4550665 v1=0.4541750 v2=0.4559579
+[pick] cp    k=256 tau=0.05 g1=0.5 g2=0.0 v1=0.4702574 all=0.4708912
+[pick] dr    k=512 tau=0.1 g1=0.0 g2=40.0 v1=0.5327627 all=0.5339663
+[pick] both  k=256 tau=0.05 g1=20.0 g2=20.0 v1=0.5430280 all=0.5442349
+[pick] pure  k=256 tau=0.05 g1=0.0 g2=0.0 v1=0.5341693 all=0.5357454
+[out] results/local/gfull_s0_valid.json
+CLEAN_EVAL_DONE 2026-11-16 15:30:47 elapsed=29.0 min
+=== seed0 valid done 2026-11-16T15:30:49+08:00 ===
+=== seed0 test scan 2026-11-16T15:30:49+08:00 ===
+  [scan] 5320000/5471370 facts (2733s, 1947 store-facts/s)
+  [scan] 5420000/5471370 facts (2784s, 1947 store-facts/s)
+[scan] done in 2811.1s | 1331.1 M pairs/s | 1946 store-facts/s (full query set per pass)
+[cache] work/gfull_s0_test_nb.npz sim=(683922, 512) val=(683922, 512)
+[stop] base MRR=0.465879 -> work/gfull_s0_test_scan.base.npz
+=== seed0 test eval 2026-11-16T16:23:39+08:00 ===
+  [chunk] 681984/683922 (143s)
+  [chunk] 683922/683922 (144s)
+[base] all=0.4658788 v1=0.4674861 v2=0.4642715
+[pick] cp    k=256 tau=0.05 g1=0.5 g2=0.0 v1=0.4823383 all=0.4808744
+[pick] dr    k=512 tau=0.1 g1=0.0 g2=40.0 v1=0.5482375 all=0.5473613
+[pick] both  k=256 tau=0.05 g1=20.0 g2=20.0 v1=0.5590953 all=0.5583042
+[pick] pure  k=256 tau=0.05 g1=0.0 g2=0.0 v1=0.5491288 all=0.5482312
+[ranks] results/local/gfull_s0_test_ranks.npz (4 arms x 683922 queries)
+[out] results/local/gfull_s0_test.json
+CLEAN_EVAL_DONE 2026-11-16 16:26:42 elapsed=2.4 min
+=== seed0 test done 2026-11-16T16:26:43+08:00 ===
+=== seed1 valid scan 2026-11-16T16:26:43+08:00 ===
+  [scan] 5320000/5471370 facts (2732s, 1947 store-facts/s)
+  [scan] 5420000/5471370 facts (2783s, 1947 store-facts/s)
+[scan] done in 2811.3s | 1331.0 M pairs/s | 1946 store-facts/s (full query set per pass)
+[cache] work/gfull_s1_valid_nb.npz sim=(683922, 512) val=(683922, 512)
+[stop] base MRR=0.454590 -> work/gfull_s1_valid_scan.base.npz
+=== seed1 valid eval 2026-11-16T17:19:28+08:00 ===
+  [chunk] 679936/683922 (1764s)
+  [chunk] 681984/683922 (1770s)
+  [chunk] 683922/683922 (1775s)
+[base] all=0.4545893 v1=0.4537217 v2=0.4554568
+[pick] cp    k=256 tau=0.05 g1=0.5 g2=0.0 v1=0.4702112 all=0.4711052
+[pick] dr    k=512 tau=0.1 g1=0.0 g2=40.0 v1=0.5329489 all=0.5342212
+[pick] both  k=256 tau=0.05 g1=20.0 g2=20.0 v1=0.5432998 all=0.5445251
+[pick] pure  k=256 tau=0.05 g1=0.0 g2=0.0 v1=0.5344797 all=0.5360821
+[out] results/local/gfull_s1_valid.json
+CLEAN_EVAL_DONE 2026-11-16 17:49:40 elapsed=29.6 min
+=== seed1 valid done 2026-11-16T17:49:41+08:00 ===
+=== seed1 test scan 2026-11-16T17:49:41+08:00 ===
+  [scan] 5320000/5471370 facts (2738s, 1943 store-facts/s)
+  [scan] 5420000/5471370 facts (2789s, 1943 store-facts/s)
+[scan] done in 2816.6s | 1328.6 M pairs/s | 1943 store-facts/s (full query set per pass)
+[cache] work/gfull_s1_test_nb.npz sim=(683922, 512) val=(683922, 512)
+[stop] base MRR=0.466147 -> work/gfull_s1_test_scan.base.npz
+=== seed1 test eval 2026-11-16T18:42:47+08:00 ===
+  [chunk] 681984/683922 (158s)
+  [chunk] 683922/683922 (159s)
+[base] all=0.4661470 v1=0.4670814 v2=0.4652126
+[pick] cp    k=256 tau=0.05 g1=0.5 g2=0.0 v1=0.4820952 all=0.4812326
+[pick] dr    k=512 tau=0.1 g1=0.0 g2=40.0 v1=0.5483661 all=0.5474310
+[pick] both  k=256 tau=0.05 g1=20.0 g2=20.0 v1=0.5593007 all=0.5585006
+[pick] pure  k=256 tau=0.05 g1=0.0 g2=0.0 v1=0.5493979 all=0.5484305
+[ranks] results/local/gfull_s1_test_ranks.npz (4 arms x 683922 queries)
+[out] results/local/gfull_s1_test.json
+CLEAN_EVAL_DONE 2026-11-16 18:46:06 elapsed=2.7 min
+=== seed1 test done 2026-11-16T18:46:08+08:00 ===
+=== seed2 valid scan 2026-11-16T18:46:08+08:00 ===
+  [scan] 5320000/5471370 facts (2734s, 1946 store-facts/s)
+  [scan] 5420000/5471370 facts (2785s, 1946 store-facts/s)
+[scan] done in 2812.7s | 1330.4 M pairs/s | 1945 store-facts/s (full query set per pass)
+[cache] work/gfull_s2_valid_nb.npz sim=(683922, 512) val=(683922, 512)
+[stop] base MRR=0.455412 -> work/gfull_s2_valid_scan.base.npz
+=== seed2 valid eval 2026-11-16T19:38:57+08:00 ===
+  [chunk] 679936/683922 (1679s)
+  [chunk] 681984/683922 (1683s)
+  [chunk] 683922/683922 (1688s)
+[base] all=0.4554124 v1=0.4546049 v2=0.4562199
+[pick] cp    k=256 tau=0.05 g1=0.5 g2=0.0 v1=0.4708547 all=0.4716053
+[pick] dr    k=512 tau=0.1 g1=0.0 g2=20.0 v1=0.5331131 all=0.5342786
+[pick] both  k=256 tau=0.05 g1=20.0 g2=20.0 v1=0.5433310 all=0.5446026
+[pick] pure  k=256 tau=0.05 g1=0.0 g2=0.0 v1=0.5344590 all=0.5359755
+[out] results/local/gfull_s2_valid.json
+CLEAN_EVAL_DONE 2026-11-16 20:07:47 elapsed=28.1 min
+=== seed2 valid done 2026-11-16T20:07:48+08:00 ===
+=== seed2 test scan 2026-11-16T20:07:48+08:00 ===
+  [scan] 5320000/5471370 facts (2724s, 1953 store-facts/s)
+  [scan] 5420000/5471370 facts (2775s, 1953 store-facts/s)
+[scan] done in 2802.4s | 1335.3 M pairs/s | 1952 store-facts/s (full query set per pass)
+[cache] work/gfull_s2_test_nb.npz sim=(683922, 512) val=(683922, 512)
+[stop] base MRR=0.466399 -> work/gfull_s2_test_scan.base.npz
+=== seed2 test eval 2026-11-16T21:00:11+08:00 ===
+  [chunk] 681984/683922 (145s)
+  [chunk] 683922/683922 (146s)
+[base] all=0.4663987 v1=0.4675219 v2=0.4652756
+[pick] cp    k=256 tau=0.05 g1=0.5 g2=0.0 v1=0.4823828 all=0.4813464
+[pick] dr    k=512 tau=0.1 g1=0.0 g2=20.0 v1=0.5484900 all=0.5476448
+[pick] both  k=256 tau=0.05 g1=20.0 g2=20.0 v1=0.5593466 all=0.5586134
+[pick] pure  k=256 tau=0.05 g1=0.0 g2=0.0 v1=0.5494284 all=0.5484278
+[ranks] results/local/gfull_s2_test_ranks.npz (4 arms x 683922 queries)
+[out] results/local/gfull_s2_test.json
+CLEAN_EVAL_DONE 2026-11-16 21:03:17 elapsed=2.5 min
+=== seed2 test done 2026-11-16T21:03:19+08:00 ===
+GFULL_DONE 2026-11-16T21:03:19+08:00

@@ -1,0 +1,15 @@
+{
+  "dataset": "GDELT",
+  "split": "test",
+  "q_stride": 1,
+  "shuffle_values": false,
+  "evidence_only": [
+    {
+      "k": 512,
+      "tau": 0.1,
+      "all": 0.4027453092006776,
+      "v1": 0.4026333664289797,
+      "v2": 0.4028572510852081
+    }
+  ]
+}

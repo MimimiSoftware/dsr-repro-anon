@@ -1,0 +1,8 @@
+{
+  "reason": "validation_plateau",
+  "convergence_verified": true,
+  "epochs": 100,
+  "best_mrr": 0.6691334031516979,
+  "elapsed_seconds": 2755.1587352752686,
+  "smoke": false
+}

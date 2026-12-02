@@ -1,0 +1,51 @@
+{
+  "a": {
+    "path": "C:\\Users\\Anonymous\\Desktop\\知识图谱演讲\\dsr_repro\\results\\local\\tce_paper\\GDELT_PUB_s2_test_ranks.npz",
+    "arm": "both",
+    "config": "both|512|0.1|5.0|10.0",
+    "checkpoint_id": "runs/tcompounde_paper_GDELTpub_seed2",
+    "q_stride": 1,
+    "n_facts": 341961
+  },
+  "b": {
+    "path": "C:\\Users\\Anonymous\\Desktop\\知识图谱演讲\\dsr_repro\\results\\local\\tce_paper\\GDELT_PUB_s2_test_ranks.npz",
+    "arm": "pure",
+    "config": "pure|128|0.1|0.0|0.0",
+    "checkpoint_id": "runs/tcompounde_paper_GDELTpub_seed2",
+    "q_stride": 1,
+    "n_facts": 341961
+  },
+  "join": {
+    "n_a": 683922,
+    "n_b": 683922,
+    "n_joined": 683922,
+    "duplicate_keys_a": 0,
+    "duplicate_keys_b": 0,
+    "nonmonotonic_a": 1,
+    "nonmonotonic_b": 1,
+    "positional_order_identical": true,
+    "target_agree_on_join": 683922,
+    "target_agree_ratio": 1.0
+  },
+  "stats": {
+    "mrr_a": 0.5563624289976885,
+    "mrr_b": 0.5512710543569462,
+    "delta": 0.005091374640742274,
+    "improved": 132123,
+    "degraded": 185962,
+    "unchanged": 365837,
+    "mean_rank_a": 28.989397913797188,
+    "mean_rank_b": 14.366015422811373
+  },
+  "bootstrap": {
+    "unit": "fact",
+    "n_unit": 341961,
+    "mean": 0.0050913746407421955,
+    "ci95": [
+      0.004763534105976819,
+      0.005418081096066973
+    ],
+    "p_positive": 1.0,
+    "se": 0.00016802044971125116
+  }
+}

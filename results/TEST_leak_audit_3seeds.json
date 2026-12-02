@@ -1,0 +1,20 @@
+{
+  "seed0": {
+    "absent_n": 14987,
+    "absent_delta": 0.0646762274515692,
+    "present_n": 2939,
+    "present_delta": 0.007345943964742696
+  },
+  "seed1": {
+    "absent_n": 14987,
+    "absent_delta": 0.06485327329575241,
+    "present_n": 2939,
+    "present_delta": 0.006214570681830789
+  },
+  "seed2": {
+    "absent_n": 14987,
+    "absent_delta": 0.06430921178686466,
+    "present_n": 2939,
+    "present_delta": 0.0037450294640693493
+  }
+}

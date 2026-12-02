@@ -1,0 +1,13 @@
+=== ICEWS05-15_TeRDy 2026-11-16T00:52:53+08:00 ===
+/root/dsr/_p2b.sh: line 9: 19715 Killed                  $PY code/knn/timing_breakdown.py --data "data/$ds" --runtime code/backbone --run "runs/$run" --split test --k "$k" --tau "$tau" --g1 "$g1" --g2 "$g2" --q_stride "$st" --device cuda:0 --label "$tag" --out "$OUT/$tag.json"
+[exit] ICEWS05-15_TeRDy rc=137 2026-11-16T00:53:27+08:00
+=== GDELT_TeRDy 2026-11-16T00:53:27+08:00 ===
+/root/dsr/_p2b.sh: line 9: 19890 Killed                  $PY code/knn/timing_breakdown.py --data "data/$ds" --runtime code/backbone --run "runs/$run" --split test --k "$k" --tau "$tau" --g1 "$g1" --g2 "$g2" --q_stride "$st" --device cuda:0 --label "$tag" --out "$OUT/$tag.json"
+[exit] GDELT_TeRDy rc=137 2026-11-16T00:54:03+08:00
+=== GDELT_TCompoundE 2026-11-16T00:54:03+08:00 ===
+/root/dsr/_p2b.sh: line 9: 20175 Killed                  $PY code/knn/timing_breakdown.py --data "data/$ds" --runtime code/backbone --run "runs/$run" --split test --k "$k" --tau "$tau" --g1 "$g1" --g2 "$g2" --q_stride "$st" --device cuda:0 --label "$tag" --out "$OUT/$tag.json"
+[exit] GDELT_TCompoundE rc=137 2026-11-16T00:54:35+08:00
+P2B_DONE 2026-11-16T00:54:35+08:00
+total 4
+drwxr-xr-x 2 root root    6 Nov 16 00:22 .
+drwxr-xr-x 3 root root 4096 Nov 16 00:22 ..

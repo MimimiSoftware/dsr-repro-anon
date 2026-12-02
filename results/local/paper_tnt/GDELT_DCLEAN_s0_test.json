@@ -1,0 +1,36 @@
+{
+  "run": "runs/tntcomplex_GDELTdclean_seed0",
+  "dataset": "GDELT",
+  "model": "TNTComplEx",
+  "rank": 6000,
+  "hp": {
+    "rank": 6000,
+    "lr": 0.35,
+    "batch": 2000,
+    "emb": 0.001,
+    "time": 0.001,
+    "freq": 0.0
+  },
+  "seed": 0,
+  "split": "test",
+  "n_facts": 252359,
+  "n_directions": 504718,
+  "ckpt": "best.pt",
+  "ckpt_sha256": "74c13776fcedab9c7e8c4919a66f70c36e1d6c5fe11ea8eca07d3737b4be72f6",
+  "filters": {
+    "test_filter": {
+      "mrr": 0.31312035494714285,
+      "h1": 0.21547874258496824,
+      "h3": 0.35260482090989426,
+      "h10": 0.49968497259856,
+      "mean_rank": 60.58100563086714
+    },
+    "to_skip": {
+      "mrr": 0.31312035494714285,
+      "h1": 0.21547874258496824,
+      "h3": 0.35260482090989426,
+      "h10": 0.49968497259856,
+      "mean_rank": 60.58100563086714
+    }
+  }
+}

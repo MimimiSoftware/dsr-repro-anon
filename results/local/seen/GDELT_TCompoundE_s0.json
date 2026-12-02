@@ -1,0 +1,45 @@
+{
+  "dataset": "GDELT",
+  "split": "test",
+  "stride": 16,
+  "arm": "both",
+  "baseline": "backbone",
+  "k": null,
+  "tau": null,
+  "n_q": 15773,
+  "overall": {
+    "baseline": 0.21676452451104253,
+    "treatment": 0.4075351314581553,
+    "delta": 0.19077060694711276
+  },
+  "groups": [
+    {
+      "name": "all",
+      "n": 31546,
+      "baseline": 0.21676452451104253,
+      "treatment": 0.4075351314581553,
+      "delta": 0.19077060694711276,
+      "share_of_total_delta": 1.0
+    },
+    {
+      "name": "lookup_gold_in_train",
+      "n": 0
+    },
+    {
+      "name": "seen_srt_gold_not_in_train",
+      "n": 22772,
+      "baseline": 0.2196638208287505,
+      "treatment": 0.43465659430663844,
+      "delta": 0.21499277347788795,
+      "share_of_total_delta": 0.8135219531399551
+    },
+    {
+      "name": "unseen_srt",
+      "n": 8774,
+      "baseline": 0.2092397039335586,
+      "treatment": 0.3371442091894458,
+      "delta": 0.12790450525588723,
+      "share_of_total_delta": 0.18647804686004493
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+=== ICEWS14_TeRDy k=512 tau=0.05 g1=0.005 g2=0.3 stride=1 2026-11-16T04:24:14+08:00 ===
+[scan] done in 3.1s | 843.1 M pairs/s | 47031 store-facts/s (full query set per pass)
+[cache] work/nb/p3_ICEWS14_TeRDy.npz sim=(17926, 512) val=(17926, 512)
+[stop] base MRR=0.646554 -> work/nb/p3_ICEWS14_TeRDy_scan.base.npz
+  [chunk] 16384/17926 (10s)
+  [chunk] 17926/17926 (10s)
+[ICEWS14_TeRDy] base=0.646554 cp=0.646999 dr=0.650564 both=0.651077
+[out] results/local/buckets_final/ICEWS14_TeRDy_ranks.npz
+=== ICEWS14_TCompoundE k=256 tau=0.05 g1=0.02 g2=1 stride=1 2026-11-16T04:25:13+08:00 ===
+[scan] done in 1.1s | 2314.0 M pairs/s | 129084 store-facts/s (full query set per pass)
+[cache] work/nb/p3_ICEWS14_TCompoundE.npz sim=(17926, 256) val=(17926, 256)
+[stop] base MRR=0.628247 -> work/nb/p3_ICEWS14_TCompoundE_scan.base.npz
+  [chunk] 16384/17926 (9s)
+  [chunk] 17926/17926 (10s)
+[ICEWS14_TCompoundE] base=0.628247 cp=0.634111 dr=0.642874 both=0.645578
+[out] results/local/buckets_final/ICEWS14_TCompoundE_ranks.npz
+=== GDELT_TeRDy k=256 tau=0.1 g1=5 g2=10 stride=16 2026-11-16T04:26:04+08:00 ===
+[scan] done in 118.9s | 1224.7 M pairs/s | 38824 store-facts/s (full query set per pass)
+[cache] work/nb/p3_GDELT_TeRDy.npz sim=(31546, 256) val=(31546, 256)
+[stop] base MRR=0.327602 -> work/nb/p3_GDELT_TeRDy_scan.base.npz
+  [chunk] 30720/31546 (6s)
+  [chunk] 31546/31546 (6s)
+[GDELT_TeRDy] base=0.327602 cp=0.282189 dr=0.395518 both=0.407294
+[out] results/local/buckets_final/GDELT_TeRDy_ranks.npz
+=== GDELT_TCompoundE k=128 tau=0.1 g1=20 g2=80 stride=16 2026-11-16T04:28:37+08:00 ===
+[scan] done in 42.2s | 3449.0 M pairs/s | 109332 store-facts/s (full query set per pass)
+[cache] work/nb/p3_GDELT_TCompoundE.npz sim=(31546, 128) val=(31546, 128)
+[stop] base MRR=0.216765 -> work/nb/p3_GDELT_TCompoundE_scan.base.npz
+  [chunk] 30720/31546 (5s)
+  [chunk] 31546/31546 (5s)
+[GDELT_TCompoundE] base=0.216765 cp=0.211922 dr=0.398083 both=0.407432
+[out] results/local/buckets_final/GDELT_TCompoundE_ranks.npz
+=== ICEWS05-15_TeRDy k=512 tau=0.1 g1=0.02 g2=0.3 stride=1 2026-11-16T04:29:48+08:00 ===
+[scan] done in 71.7s | 948.4 M pairs/s | 10288 store-facts/s (full query set per pass)
+[cache] work/nb/p3_ICEWS05-15_TeRDy.npz sim=(92184, 512) val=(92184, 512)
+[stop] base MRR=0.697920 -> work/nb/p3_ICEWS05-15_TeRDy_scan.base.npz
+  [chunk] 92160/92184 (72s)
+  [chunk] 92184/92184 (72s)
+[ICEWS05-15_TeRDy] base=0.697920 cp=0.700971 dr=0.702100 both=0.703773
+[out] results/local/buckets_final/ICEWS05-15_TeRDy_ranks.npz
+=== ICEWS05-15_TCompoundE k=256 tau=0.05 g1=0.1 g2=3 stride=1 2026-11-16T04:36:37+08:00 ===
+[scan] done in 19.7s | 3447.0 M pairs/s | 37392 store-facts/s (full query set per pass)
+[cache] work/nb/p3_ICEWS05-15_TCompoundE.npz sim=(92184, 256) val=(92184, 256)
+[stop] base MRR=0.658595 -> work/nb/p3_ICEWS05-15_TCompoundE_scan.base.npz
+  [chunk] 92160/92184 (72s)
+  [chunk] 92184/92184 (72s)
+[ICEWS05-15_TCompoundE] base=0.658595 cp=0.647845 dr=0.685350 both=0.694381
+[out] results/local/buckets_final/ICEWS05-15_TCompoundE_ranks.npz
+[ICEWS14_TeRDy] base=0.6466 cp=0.6470 dr=0.6506 both=0.6511 | both-dr +0.0005 CI[-0.0000,+0.0010] | both-cp +0.0041 CI[+0.0026,+0.0055]
+[ICEWS14_TCompoundE] base=0.6282 cp=0.6341 dr=0.6429 both=0.6456 | both-dr +0.0027 CI[+0.0016,+0.0038] | both-cp +0.0115 CI[+0.0095,+0.0134]
+[GDELT_TeRDy] base=0.3276 cp=0.2822 dr=0.3955 both=0.4073 | both-dr +0.0118 CI[+0.0101,+0.0134] | both-cp +0.1251 CI[+0.1203,+0.1299]
+[GDELT_TCompoundE] base=0.2168 cp=0.2119 dr=0.3981 both=0.4074 | both-dr +0.0093 CI[+0.0079,+0.0108] | both-cp +0.1955 CI[+0.1896,+0.2015]
+[ICEWS05-15_TeRDy] base=0.6979 cp=0.7010 dr=0.7021 both=0.7038 | both-dr +0.0017 CI[+0.0010,+0.0023] | both-cp +0.0028 CI[+0.0023,+0.0033]
+[ICEWS05-15_TCompoundE] base=0.6586 cp=0.6478 dr=0.6853 both=0.6944 | both-dr +0.0090 CI[+0.0082,+0.0099] | both-cp +0.0465 CI[+0.0451,+0.0480]
+[out] results/local/buckets_final_analysis.json
+P3_DONE 2026-11-16T04:42:39+08:00

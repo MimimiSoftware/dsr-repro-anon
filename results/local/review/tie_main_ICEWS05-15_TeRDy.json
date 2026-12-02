@@ -1,0 +1,44 @@
+{
+ "label": "ICEWS05-15/TeRDy/test",
+ "data": "data\\ICEWS05-15",
+ "split": "test",
+ "run": "runs\\TeRDy_ICEWS05-15_seed0",
+ "backbone": "TeRDy",
+ "rank": 8000,
+ "n_q": 92184,
+ "filter": "test_filter.pickle via tkg_knn.filtered_ranks, both directions",
+ "nb": "work\\tie515_TeRDy_nb.npz",
+ "cp": {
+  "tau": 30.0,
+  "beta": 64.0,
+  "mode": "std",
+  "norm": "rowsum"
+ },
+ "joint": {
+  "g1": 0.02,
+  "g2": 0.3
+ },
+ "backbone_mrr": {
+  "opt": 0.6979202340319004,
+  "avg": 0.6979202340317983,
+  "pes": 0.6979202340316963
+ },
+ "fused_mrr": {
+  "opt": 0.7037734455680187,
+  "avg": 0.7037734455679167,
+  "pes": 0.7037734455678145
+ },
+ "pure_by_spec": {
+  "512:0.1": {
+   "opt": 0.6617819247954351,
+   "avg": 0.6612536616430298,
+   "pes": 0.6612384136752583
+  }
+ },
+ "tie": {
+  "fused_total_ties_with_gold": 2,
+  "fused_max_ties_single_query": 1,
+  "pure_max_ties_single_query": 10479
+ },
+ "elapsed_s": 129.5
+}

@@ -1,0 +1,23 @@
+{
+ "combo": "GDELT/TeRDy",
+ "seed": "s1",
+ "n_q": 31546,
+ "buckets": {
+  "agree": {
+   "n": 4266,
+   "cp": 0.366393,
+   "dr": 0.425157,
+   "both": 0.435686,
+   "both_minus_dr": 0.010529,
+   "share": 0.1352
+  },
+  "conflict": {
+   "n": 27280,
+   "cp": 0.338806,
+   "dr": 0.392915,
+   "both": 0.403732,
+   "both_minus_dr": 0.010817,
+   "share": 0.8648
+  }
+ }
+}

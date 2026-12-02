@@ -1,0 +1,86 @@
+
+$ /usr/local/bin/python /root/knn/knn_bundle/code/knn/dense_knn_stream.py --data data/ICEWS05-15 --runtime code/backbone --run runs/TeRDy_ICEWS05-15_seed1 --split valid --k 512 --tau 0.05 --cache work/nb_ICEWS05-15_seed1_valid_m512.npz --out work/base_ICEWS05-15_seed1_valid --stop_after_cache
+[keys] queries (92550, 8000) (25.8s)
+  [scan] 20000/737924 facts (120s)
+  [scan] 120000/737924 facts (566s)
+  [scan] 220000/737924 facts (1008s)
+  [scan] 320000/737924 facts (1449s)
+  [scan] 420000/737924 facts (1886s)
+  [scan] 520000/737924 facts (2321s)
+  [scan] 620000/737924 facts (2759s)
+  [scan] 720000/737924 facts (3194s)
+[scan] done in 3274.0s
+[stop] base MRR=0.699381 -> work/base_ICEWS05-15_seed1_valid.base.npz
+
+$ /usr/local/bin/python /root/knn/knn_bundle/code/knn/score_from_nb.py --data data/ICEWS05-15 --split valid --base work/base_ICEWS05-15_seed1_valid.base.npz --nb work/nb_ICEWS05-15_seed1_valid_m512.npz --configs 512:0.1 --lams 0.02,0.05,0.1,0.2,0.3,0.5 --out work/score_ICEWS05-15_seed1_valid.json
+[nb] (92550, 512) sorted, top1 mean=0.7622
+  [chunk] 4000/92550 (10s)
+  [chunk] 8000/92550 (20s)
+  [chunk] 12000/92550 (30s)
+  [chunk] 16000/92550 (40s)
+  [chunk] 20000/92550 (49s)
+  [chunk] 24000/92550 (59s)
+  [chunk] 28000/92550 (69s)
+  [chunk] 32000/92550 (79s)
+  [chunk] 36000/92550 (89s)
+  [chunk] 40000/92550 (99s)
+  [chunk] 44000/92550 (109s)
+  [chunk] 48000/92550 (120s)
+  [chunk] 52000/92550 (130s)
+  [chunk] 56000/92550 (141s)
+  [chunk] 60000/92550 (151s)
+  [chunk] 64000/92550 (161s)
+  [chunk] 68000/92550 (171s)
+  [chunk] 72000/92550 (181s)
+  [chunk] 76000/92550 (192s)
+  [chunk] 80000/92550 (202s)
+  [chunk] 84000/92550 (212s)
+  [chunk] 88000/92550 (222s)
+  [chunk] 92000/92550 (232s)
+  [chunk] 92550/92550 (234s)
+[base] all=0.699381 v1=0.699802 v2=0.698960
+  k=512 tau=0.1 ev=0.6631 lam*=0.2 v1=0.701778 v2=0.700964 dV1=+0.001976 dV2=+0.002004
+
+$ /usr/local/bin/python /root/knn/knn_bundle/code/knn/dense_knn_stream.py --data data/ICEWS05-15 --runtime code/backbone --run runs/TeRDy_ICEWS05-15_seed1 --split test --k 512 --tau 0.05 --cache work/nb_ICEWS05-15_seed1_test_m512.npz --out work/base_ICEWS05-15_seed1_test --stop_after_cache
+[keys] queries (92184, 8000) (21.6s)
+  [scan] 20000/737924 facts (115s)
+  [scan] 120000/737924 facts (567s)
+  [scan] 220000/737924 facts (1019s)
+  [scan] 320000/737924 facts (1467s)
+  [scan] 420000/737924 facts (1916s)
+  [scan] 520000/737924 facts (2357s)
+  [scan] 620000/737924 facts (2800s)
+  [scan] 720000/737924 facts (3247s)
+[scan] done in 3325.9s
+[stop] base MRR=0.697393 -> work/base_ICEWS05-15_seed1_test.base.npz
+
+$ /usr/local/bin/python /root/knn/knn_bundle/code/knn/score_from_nb.py --data data/ICEWS05-15 --split test --base work/base_ICEWS05-15_seed1_test.base.npz --nb work/nb_ICEWS05-15_seed1_test_m512.npz --configs 512:0.1 --lams 0.2 --out work/score_ICEWS05-15_seed1_test.json --dump_ranks 512:0.1:0.2
+[nb] (92184, 512) sorted, top1 mean=0.7616
+[dump] will save ranks for k=512 tau=0.1 lam=0.2
+  [chunk] 4000/92184 (2s)
+  [chunk] 8000/92184 (4s)
+  [chunk] 12000/92184 (6s)
+  [chunk] 16000/92184 (8s)
+  [chunk] 20000/92184 (10s)
+  [chunk] 24000/92184 (12s)
+  [chunk] 28000/92184 (14s)
+  [chunk] 32000/92184 (16s)
+  [chunk] 36000/92184 (18s)
+  [chunk] 40000/92184 (20s)
+  [chunk] 44000/92184 (22s)
+  [chunk] 48000/92184 (24s)
+  [chunk] 52000/92184 (26s)
+  [chunk] 56000/92184 (28s)
+  [chunk] 60000/92184 (30s)
+  [chunk] 64000/92184 (32s)
+  [chunk] 68000/92184 (35s)
+  [chunk] 72000/92184 (37s)
+  [chunk] 76000/92184 (39s)
+  [chunk] 80000/92184 (41s)
+  [chunk] 84000/92184 (43s)
+  [chunk] 88000/92184 (45s)
+  [chunk] 92000/92184 (47s)
+  [chunk] 92184/92184 (47s)
+[dump] work/score_ICEWS05-15_seed1_test_ranks.npz
+[base] all=0.697393 v1=0.697298 v2=0.697489
+  k=512 tau=0.1 ev=0.6609 lam*=0.2 v1=0.699189 v2=0.699358 dV1=+0.001891 dV2=+0.001869

@@ -1,0 +1,175 @@
+[2026-11-15T23:09:44+0800] === P0 seed0 start (stride 64) ===
+[2026-11-15T23:09:44+0800] step1: VALID scan
+[gpu] NVIDIA GeForce RTX 3090 arch=TeRDy torch=2.9.1+cu128 cuda=12.8 free=23.27/23.57 GiB tf32=False
+[pilot] q_stride=64: 5344/341961 valid facts
+[keys] queries (10688, 6000) (0.4s)
+[vram] per store-chunk 9.01 GiB, free 22.94 / 23.57 GiB, headroom +13.93 GiB
+  [scan] 20000/5471370 facts (1s, 25263 store-facts/s)
+  [scan] 120000/5471370 facts (2s, 66169 store-facts/s)
+  [scan] 220000/5471370 facts (3s, 77630 store-facts/s)
+  [scan] 320000/5471370 facts (4s, 83077 store-facts/s)
+  [scan] 420000/5471370 facts (5s, 86266 store-facts/s)
+  [scan] 520000/5471370 facts (6s, 88345 store-facts/s)
+  [scan] 620000/5471370 facts (7s, 89798 store-facts/s)
+  [scan] 720000/5471370 facts (8s, 90886 store-facts/s)
+  [scan] 820000/5471370 facts (9s, 91746 store-facts/s)
+  [scan] 920000/5471370 facts (10s, 92398 store-facts/s)
+  [scan] 1020000/5471370 facts (11s, 92919 store-facts/s)
+  [scan] 1120000/5471370 facts (12s, 93349 store-facts/s)
+  [scan] 1220000/5471370 facts (13s, 93715 store-facts/s)
+  [scan] 1320000/5471370 facts (14s, 94025 store-facts/s)
+  [scan] 1420000/5471370 facts (15s, 94297 store-facts/s)
+  [scan] 1520000/5471370 facts (16s, 94528 store-facts/s)
+  [scan] 1620000/5471370 facts (17s, 94733 store-facts/s)
+  [scan] 1720000/5471370 facts (18s, 94930 store-facts/s)
+  [scan] 1820000/5471370 facts (19s, 95094 store-facts/s)
+  [scan] 1920000/5471370 facts (20s, 95243 store-facts/s)
+  [scan] 2020000/5471370 facts (21s, 95374 store-facts/s)
+  [scan] 2120000/5471370 facts (22s, 95510 store-facts/s)
+  [scan] 2220000/5471370 facts (23s, 95648 store-facts/s)
+  [scan] 2320000/5471370 facts (24s, 95765 store-facts/s)
+  [scan] 2420000/5471370 facts (25s, 95878 store-facts/s)
+  [scan] 2520000/5471370 facts (26s, 95980 store-facts/s)
+  [scan] 2620000/5471370 facts (27s, 96071 store-facts/s)
+  [scan] 2720000/5471370 facts (28s, 96154 store-facts/s)
+  [scan] 2820000/5471370 facts (29s, 96234 store-facts/s)
+  [scan] 2920000/5471370 facts (30s, 96310 store-facts/s)
+  [scan] 3020000/5471370 facts (31s, 96381 store-facts/s)
+  [scan] 3120000/5471370 facts (32s, 96443 store-facts/s)
+  [scan] 3220000/5471370 facts (33s, 96506 store-facts/s)
+  [scan] 3320000/5471370 facts (34s, 96563 store-facts/s)
+  [scan] 3420000/5471370 facts (35s, 96619 store-facts/s)
+  [scan] 3520000/5471370 facts (36s, 96668 store-facts/s)
+  [scan] 3620000/5471370 facts (37s, 96713 store-facts/s)
+  [scan] 3720000/5471370 facts (38s, 96760 store-facts/s)
+  [scan] 3820000/5471370 facts (39s, 96801 store-facts/s)
+  [scan] 3920000/5471370 facts (40s, 96837 store-facts/s)
+  [scan] 4020000/5471370 facts (41s, 96873 store-facts/s)
+  [scan] 4120000/5471370 facts (43s, 96904 store-facts/s)
+  [scan] 4220000/5471370 facts (44s, 96934 store-facts/s)
+  [scan] 4320000/5471370 facts (45s, 96960 store-facts/s)
+  [scan] 4420000/5471370 facts (46s, 96991 store-facts/s)
+  [scan] 4520000/5471370 facts (47s, 97015 store-facts/s)
+  [scan] 4620000/5471370 facts (48s, 97040 store-facts/s)
+  [scan] 4720000/5471370 facts (49s, 97065 store-facts/s)
+  [scan] 4820000/5471370 facts (50s, 97085 store-facts/s)
+  [scan] 4920000/5471370 facts (51s, 97107 store-facts/s)
+  [scan] 5020000/5471370 facts (52s, 97126 store-facts/s)
+  [scan] 5120000/5471370 facts (53s, 97144 store-facts/s)
+  [scan] 5220000/5471370 facts (54s, 97163 store-facts/s)
+  [scan] 5320000/5471370 facts (55s, 97181 store-facts/s)
+  [scan] 5420000/5471370 facts (56s, 97197 store-facts/s)
+[scan] done in 56.3s | 1038.5 M pairs/s | 97161 store-facts/s (full query set per pass)
+[cache] work/gpub_s0_valid_nb.npz sim=(10688, 512) val=(10688, 512)
+[stop] base MRR=0.449821 -> work/gpub_s0_valid_scan.base.npz
+[2026-11-15T23:10:53+0800] step2: VALID select
+[plan] 196 cells over 2 (k,tau); cp=True dr=True; filter=validation_filter
+  [chunk] 2048/10688 (6s)
+  [chunk] 4096/10688 (11s)
+  [chunk] 6144/10688 (17s)
+  [chunk] 8192/10688 (23s)
+  [chunk] 10240/10688 (28s)
+  [chunk] 10688/10688 (29s)
+[base] all=0.4498214 v1=0.4425825 v2=0.4570603
+[pick] cp    k=256 tau=0.05 g1=0.5 g2=0.0 v1=0.4532625 all=0.4629205
+[pick] dr    k=512 tau=0.1 g1=0.0 g2=8.0 v1=0.5197581 all=0.5271616
+[pick] both  k=256 tau=0.05 g1=20.0 g2=20.0 v1=0.5272317 all=0.5370799
+[pick] pure  k=256 tau=0.05 g1=0.0 g2=0.0 v1=0.5209811 all=0.5291664
+[out] results/local/gpub_s0_valid.json
+CLEAN_EVAL_DONE 2026-11-15 23:11:30 elapsed=0.5 min
+[2026-11-15T23:11:31+0800] step3: TEST scan
+[gpu] NVIDIA GeForce RTX 3090 arch=TeRDy torch=2.9.1+cu128 cuda=12.8 free=23.27/23.57 GiB tf32=False
+[pilot] q_stride=64: 5344/341961 test facts
+[keys] queries (10688, 6000) (0.4s)
+[vram] per store-chunk 9.01 GiB, free 22.94 / 23.57 GiB, headroom +13.93 GiB
+  [scan] 20000/5471370 facts (1s, 25947 store-facts/s)
+  [scan] 120000/5471370 facts (2s, 66847 store-facts/s)
+  [scan] 220000/5471370 facts (3s, 78199 store-facts/s)
+  [scan] 320000/5471370 facts (4s, 83567 store-facts/s)
+  [scan] 420000/5471370 facts (5s, 86646 store-facts/s)
+  [scan] 520000/5471370 facts (6s, 88670 store-facts/s)
+  [scan] 620000/5471370 facts (7s, 90095 store-facts/s)
+  [scan] 720000/5471370 facts (8s, 91144 store-facts/s)
+  [scan] 820000/5471370 facts (9s, 91943 store-facts/s)
+  [scan] 920000/5471370 facts (10s, 92579 store-facts/s)
+  [scan] 1020000/5471370 facts (11s, 93102 store-facts/s)
+  [scan] 1120000/5471370 facts (12s, 93535 store-facts/s)
+  [scan] 1220000/5471370 facts (13s, 93897 store-facts/s)
+  [scan] 1320000/5471370 facts (14s, 94209 store-facts/s)
+  [scan] 1420000/5471370 facts (15s, 94478 store-facts/s)
+  [scan] 1520000/5471370 facts (16s, 94710 store-facts/s)
+  [scan] 1620000/5471370 facts (17s, 94901 store-facts/s)
+  [scan] 1720000/5471370 facts (18s, 95025 store-facts/s)
+  [scan] 1820000/5471370 facts (19s, 95160 store-facts/s)
+  [scan] 1920000/5471370 facts (20s, 95312 store-facts/s)
+  [scan] 2020000/5471370 facts (21s, 95443 store-facts/s)
+  [scan] 2120000/5471370 facts (22s, 95564 store-facts/s)
+  [scan] 2220000/5471370 facts (23s, 95670 store-facts/s)
+  [scan] 2320000/5471370 facts (24s, 95771 store-facts/s)
+  [scan] 2420000/5471370 facts (25s, 95861 store-facts/s)
+  [scan] 2520000/5471370 facts (26s, 95945 store-facts/s)
+  [scan] 2620000/5471370 facts (27s, 96017 store-facts/s)
+  [scan] 2720000/5471370 facts (28s, 96089 store-facts/s)
+  [scan] 2820000/5471370 facts (29s, 96152 store-facts/s)
+  [scan] 2920000/5471370 facts (30s, 96210 store-facts/s)
+  [scan] 3020000/5471370 facts (31s, 96262 store-facts/s)
+  [scan] 3120000/5471370 facts (32s, 96316 store-facts/s)
+  [scan] 3220000/5471370 facts (33s, 96365 store-facts/s)
+  [scan] 3320000/5471370 facts (34s, 96408 store-facts/s)
+  [scan] 3420000/5471370 facts (35s, 96449 store-facts/s)
+  [scan] 3520000/5471370 facts (36s, 96486 store-facts/s)
+  [scan] 3620000/5471370 facts (38s, 96522 store-facts/s)
+  [scan] 3720000/5471370 facts (39s, 96559 store-facts/s)
+  [scan] 3820000/5471370 facts (40s, 96590 store-facts/s)
+  [scan] 3920000/5471370 facts (41s, 96618 store-facts/s)
+  [scan] 4020000/5471370 facts (42s, 96647 store-facts/s)
+  [scan] 4120000/5471370 facts (43s, 96677 store-facts/s)
+  [scan] 4220000/5471370 facts (44s, 96702 store-facts/s)
+  [scan] 4320000/5471370 facts (45s, 96723 store-facts/s)
+  [scan] 4420000/5471370 facts (46s, 96745 store-facts/s)
+  [scan] 4520000/5471370 facts (47s, 96768 store-facts/s)
+  [scan] 4620000/5471370 facts (48s, 96788 store-facts/s)
+  [scan] 4720000/5471370 facts (49s, 96806 store-facts/s)
+  [scan] 4820000/5471370 facts (50s, 96825 store-facts/s)
+  [scan] 4920000/5471370 facts (51s, 96843 store-facts/s)
+  [scan] 5020000/5471370 facts (52s, 96859 store-facts/s)
+  [scan] 5120000/5471370 facts (53s, 96876 store-facts/s)
+  [scan] 5220000/5471370 facts (54s, 96894 store-facts/s)
+  [scan] 5320000/5471370 facts (55s, 96911 store-facts/s)
+  [scan] 5420000/5471370 facts (56s, 96928 store-facts/s)
+[scan] done in 56.5s | 1035.6 M pairs/s | 96894 store-facts/s (full query set per pass)
+[cache] work/gpub_s0_test_nb.npz sim=(10688, 512) val=(10688, 512)
+[stop] base MRR=0.465469 -> work/gpub_s0_test_scan.base.npz
+[2026-11-15T23:12:41+0800] step4: TEST frozen pick
+[plan] 4 cells over 2 (k,tau); cp=True dr=True; filter=test_filter
+  [chunk] 2048/10688 (1s)
+  [chunk] 4096/10688 (1s)
+  [chunk] 6144/10688 (2s)
+  [chunk] 8192/10688 (2s)
+  [chunk] 10240/10688 (3s)
+  [chunk] 10688/10688 (3s)
+[base] all=0.4654686 v1=0.4747762 v2=0.4561610
+[pick] cp    k=256 tau=0.05 g1=0.5 g2=0.0 v1=0.4901335 all=0.4797221
+[pick] dr    k=512 tau=0.1 g1=0.0 g2=8.0 v1=0.5574597 all=0.5514145
+[pick] both  k=256 tau=0.05 g1=20.0 g2=20.0 v1=0.5706207 all=0.5631315
+[pick] pure  k=256 tau=0.05 g1=0.0 g2=0.0 v1=0.5622585 all=0.5545557
+[ranks] results/local/gpub_s0_test_ranks.npz (4 arms x 10688 queries)
+[out] results/local/gpub_s0_test.json
+CLEAN_EVAL_DONE 2026-11-15 23:12:52 elapsed=0.0 min
+[2026-11-15T23:12:53+0800] step5: TEST shuffled values
+[shuffle] neighbour values permuted across queries (rng 123)
+[plan] 4 cells over 2 (k,tau); cp=True dr=True; filter=test_filter
+  [chunk] 2048/10688 (1s)
+  [chunk] 4096/10688 (1s)
+  [chunk] 6144/10688 (2s)
+  [chunk] 8192/10688 (2s)
+  [chunk] 10240/10688 (2s)
+  [chunk] 10688/10688 (3s)
+[base] all=0.4654686 v1=0.4747762 v2=0.4561610
+[pick] cp    k=256 tau=0.05 g1=0.5 g2=0.0 v1=0.4901335 all=0.4797221
+[pick] dr    k=512 tau=0.1 g1=0.0 g2=8.0 v1=0.0318118 all=0.0337736
+[pick] both  k=256 tau=0.05 g1=20.0 g2=20.0 v1=0.0415061 all=0.0430065
+[pick] pure  k=256 tau=0.05 g1=0.0 g2=0.0 v1=0.0250151 all=0.0257447
+[out] results/local/gpub_s0_test_shuffled.json
+CLEAN_EVAL_DONE 2026-11-15 23:13:04 elapsed=0.0 min
+[2026-11-15T23:13:05+0800] === P0 seed0 DONE ===

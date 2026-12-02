@@ -1,0 +1,8 @@
+{
+  "reason": "epoch_cap",
+  "convergence_verified": false,
+  "epochs": 400,
+  "best_mrr": 0.6502901417642563,
+  "elapsed_seconds": 7003.590337276459,
+  "smoke": false
+}

@@ -1,0 +1,50 @@
+{
+  "ICEWS14/TeRDy": {
+    "cp_zero_searched": false,
+    "dr_zero_searched": false,
+    "joint_cartesian": true,
+    "joint_has_zero_zero": true,
+    "n_joint_cells": 192,
+    "n_specs": 3
+  },
+  "ICEWS14/TCompoundE": {
+    "cp_zero_searched": false,
+    "dr_zero_searched": false,
+    "joint_cartesian": true,
+    "joint_has_zero_zero": true,
+    "n_joint_cells": 192,
+    "n_specs": 3
+  },
+  "ICEWS05-15/TeRDy": {
+    "cp_zero_searched": false,
+    "dr_zero_searched": false,
+    "joint_cartesian": true,
+    "joint_has_zero_zero": true,
+    "n_joint_cells": 192,
+    "n_specs": 3
+  },
+  "ICEWS05-15/TCompoundE": {
+    "cp_zero_searched": false,
+    "dr_zero_searched": false,
+    "joint_cartesian": true,
+    "joint_has_zero_zero": true,
+    "n_joint_cells": 192,
+    "n_specs": 3
+  },
+  "GDELT/TeRDy": {
+    "cp_zero_searched": false,
+    "dr_zero_searched": false,
+    "joint_cartesian": true,
+    "joint_has_zero_zero": true,
+    "n_joint_cells": 363,
+    "n_specs": 3
+  },
+  "GDELT/TCompoundE": {
+    "cp_zero_searched": false,
+    "dr_zero_searched": false,
+    "joint_cartesian": true,
+    "joint_has_zero_zero": true,
+    "n_joint_cells": 363,
+    "n_specs": 3
+  }
+}

@@ -1,0 +1,8 @@
+[scan] done in 56.4s | 1036.0 M pairs/s | 96933 store-facts/s (full query set per pass)
+[cache] work/cpoff_s0_test_nb.npz sim=(10688, 512) val=(10688, 512)
+[stop] base MRR=0.465469 -> work/cpoff_s0_test_scan.base.npz
+[base] all=0.4654686 v1=0.4747762 v2=0.4561610
+[pick] dr    k=256 tau=0.05 g1=0.0 g2=20.0 v1=0.5577264 all=0.5514038
+[out] results/local/gpub_s0_cpoff_joint.json
+CLEAN_EVAL_DONE 2026-11-16 01:43:27 elapsed=0.0 min
+CPOFF_S0_DONE 2026-11-16T01:43:28+08:00

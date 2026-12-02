@@ -1,0 +1,1 @@
+每行的批次数目来自 ICEWS14/TeRDy -> buckets2/ICEWS14_TeRDy，ICEWS14/TCompoundE -> buckets3/ICEWS14_TCE，ICEWS05-15/TeRDy -> buckets2/ICEWS05-15_TeRDy，ICEWS05-15/TCompoundE -> buckets3/ICEWS05-15_TCE，GDELT/TeRDy -> buckets2/GDELT_TeRDy，GDELT/TCompoundE -> buckets3/GDELT_TCE；这些是旧诊断批次的选参，与最终主表不同，故只用于说明覆盖度与增益的关系，不参与主表比较。

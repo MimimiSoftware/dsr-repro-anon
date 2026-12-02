@@ -1,0 +1,23 @@
+{
+ "combo": "GDELT/TCompoundE",
+ "seed": "s2",
+ "n_q": 504718,
+ "buckets": {
+  "agree": {
+   "n": 69973,
+   "cp": 0.299926,
+   "dr": 0.437564,
+   "both": 0.445675,
+   "both_minus_dr": 0.008111,
+   "share": 0.1386
+  },
+  "conflict": {
+   "n": 434745,
+   "cp": 0.214846,
+   "dr": 0.398184,
+   "both": 0.404527,
+   "both_minus_dr": 0.006343,
+   "share": 0.8614
+  }
+ }
+}

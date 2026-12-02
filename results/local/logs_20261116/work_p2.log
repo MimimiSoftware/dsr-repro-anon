@@ -1,0 +1,212 @@
+=== ICEWS05-15_TeRDy 2026-11-16T01:02:45+08:00 ===
+[setup] ICEWS05-15_TeRDy n_q=92184 n_ent=10488 rank=8000 store=737924 k=512 tau=0.1 filter=test_filter
+[build] 2.4s (307468 facts/s); full-resident keys would be 22520 MiB
+[backbone] 6.01s
+[retrieve] 121.72s
+[cp] 24.61s
+[fuse] 33.66s mrr=0.703773
+{
+  "label": "ICEWS05-15_TeRDy",
+  "dataset": "ICEWS05-15",
+  "run": "TeRDy_ICEWS05-15_seed0",
+  "split": "test",
+  "n_q": 92184,
+  "k": 512,
+  "tau": 0.1,
+  "g1": 0.02,
+  "g2": 0.3,
+  "q_stride": 1,
+  "train_facts": 368962,
+  "store_n": 737924,
+  "filter": "test_filter",
+  "device": "cuda:0",
+  "streaming": true,
+  "store_chunk": 20000,
+  "q_chunk": 512,
+  "build_s": 2.4,
+  "store_MiB_resident": 22519.7,
+  "backbone_s": 6.01,
+  "backbone_MiB": 3688.1,
+  "qkeys_MiB": 2813.2,
+  "retrieve_s": 121.72,
+  "cp_s": 24.61,
+  "fuse_eval_s": 33.66,
+  "mrr": 0.7037734,
+  "h1": 0.62295,
+  "h3": 0.75631,
+  "h10": 0.84982,
+  "total_s": 188.4,
+  "online_s": 179.99,
+  "ratio_total_over_backbone": 31.35,
+  "ratio_online_over_backbone": 29.95,
+  "per_query_ms": {
+    "backbone_s": 0.065,
+    "retrieve_s": 1.32,
+    "cp_s": 0.267,
+    "fuse_eval_s": 0.365
+  },
+  "peak_gpu_MiB": 12272.8,
+  "notes": "build is one-off; online = retrieve + cp + fuse_eval; store_MiB_resident is the hypothetical full key matrix, never materialised (store is streamed in store_chunk blocks)"
+}
+[exit] ICEWS05-15_TeRDy rc=0 2026-11-16T01:06:10+08:00
+=== ICEWS05-15_TCompoundE 2026-11-16T01:06:10+08:00 ===
+[setup] ICEWS05-15_TCompoundE n_q=92184 n_ent=10488 rank=2000 store=737924 k=256 tau=0.05 filter=test_filter
+[build] 0.3s (2459747 facts/s); full-resident keys would be 5630 MiB
+[backbone] 4.8s
+[retrieve] 31.12s
+[cp] 25.37s
+[fuse] 29.11s mrr=0.694381
+{
+  "label": "ICEWS05-15_TCompoundE",
+  "dataset": "ICEWS05-15",
+  "run": "tcompounde_ICEWS05-15_seed0",
+  "split": "test",
+  "n_q": 92184,
+  "k": 256,
+  "tau": 0.05,
+  "g1": 0.1,
+  "g2": 3.0,
+  "q_stride": 1,
+  "train_facts": 368962,
+  "store_n": 737924,
+  "filter": "test_filter",
+  "device": "cuda:0",
+  "streaming": true,
+  "store_chunk": 20000,
+  "q_chunk": 512,
+  "build_s": 0.3,
+  "store_MiB_resident": 5629.9,
+  "backbone_s": 4.8,
+  "backbone_MiB": 3688.1,
+  "qkeys_MiB": 703.3,
+  "retrieve_s": 31.12,
+  "cp_s": 25.37,
+  "fuse_eval_s": 29.11,
+  "mrr": 0.6943808,
+  "h1": 0.6146,
+  "h3": 0.74435,
+  "h10": 0.84013,
+  "total_s": 90.7,
+  "online_s": 85.6,
+  "ratio_total_over_backbone": 18.9,
+  "ratio_online_over_backbone": 17.83,
+  "per_query_ms": {
+    "backbone_s": 0.052,
+    "retrieve_s": 0.338,
+    "cp_s": 0.275,
+    "fuse_eval_s": 0.316
+  },
+  "peak_gpu_MiB": 1794.5,
+  "notes": "build is one-off; online = retrieve + cp + fuse_eval; store_MiB_resident is the hypothetical full key matrix, never materialised (store is streamed in store_chunk blocks)"
+}
+[exit] ICEWS05-15_TCompoundE rc=0 2026-11-16T01:07:47+08:00
+=== GDELT_TeRDy 2026-11-16T01:07:47+08:00 ===
+[setup] GDELT_TeRDy n_q=31546 n_ent=500 rank=6000 store=4616330 k=256 tau=0.1 filter=test_filter
+[build] 10.43s (442601 facts/s); full-resident keys would be 105659 MiB
+[backbone] 0.24s
+[retrieve] 120.59s
+[cp] 3.62s
+[fuse] 0.69s mrr=0.407294
+{
+  "label": "GDELT_TeRDy",
+  "dataset": "GDELT",
+  "run": "TeRDy_GDELT_seed0",
+  "split": "test",
+  "n_q": 31546,
+  "k": 256,
+  "tau": 0.1,
+  "g1": 5.0,
+  "g2": 10.0,
+  "q_stride": 16,
+  "train_facts": 2308165,
+  "store_n": 4616330,
+  "filter": "test_filter",
+  "device": "cuda:0",
+  "streaming": true,
+  "store_chunk": 20000,
+  "q_chunk": 512,
+  "build_s": 10.43,
+  "store_MiB_resident": 105659.4,
+  "backbone_s": 0.24,
+  "backbone_MiB": 60.2,
+  "qkeys_MiB": 722.0,
+  "retrieve_s": 120.59,
+  "cp_s": 3.62,
+  "fuse_eval_s": 0.69,
+  "mrr": 0.4072942,
+  "h1": 0.30619,
+  "h3": 0.45232,
+  "h10": 0.59855,
+  "total_s": 135.57,
+  "online_s": 124.9,
+  "ratio_total_over_backbone": 564.88,
+  "ratio_online_over_backbone": 520.42,
+  "per_query_ms": {
+    "backbone_s": 0.008,
+    "retrieve_s": 3.823,
+    "cp_s": 0.115,
+    "fuse_eval_s": 0.022
+  },
+  "peak_gpu_MiB": 8363.2,
+  "notes": "build is one-off; online = retrieve + cp + fuse_eval; store_MiB_resident is the hypothetical full key matrix, never materialised (store is streamed in store_chunk blocks)"
+}
+[exit] GDELT_TeRDy rc=0 2026-11-16T01:10:13+08:00
+=== GDELT_TCompoundE 2026-11-16T01:10:13+08:00 ===
+[setup] GDELT_TCompoundE n_q=31546 n_ent=500 rank=2000 store=4616330 k=128 tau=0.1 filter=test_filter
+[build] 1.41s (3273993 facts/s); full-resident keys would be 35220 MiB
+[backbone] 0.17s
+[retrieve] 43.8s
+[cp] 3.35s
+[fuse] 0.67s mrr=0.407432
+{
+  "label": "GDELT_TCompoundE",
+  "dataset": "GDELT",
+  "run": "tcompounde_GDELT_seed0",
+  "split": "test",
+  "n_q": 31546,
+  "k": 128,
+  "tau": 0.1,
+  "g1": 20.0,
+  "g2": 80.0,
+  "q_stride": 16,
+  "train_facts": 2308165,
+  "store_n": 4616330,
+  "filter": "test_filter",
+  "device": "cuda:0",
+  "streaming": true,
+  "store_chunk": 20000,
+  "q_chunk": 512,
+  "build_s": 1.41,
+  "store_MiB_resident": 35219.8,
+  "backbone_s": 0.17,
+  "backbone_MiB": 60.2,
+  "qkeys_MiB": 240.7,
+  "retrieve_s": 43.8,
+  "cp_s": 3.35,
+  "fuse_eval_s": 0.67,
+  "mrr": 0.4074318,
+  "h1": 0.30644,
+  "h3": 0.45169,
+  "h10": 0.59833,
+  "total_s": 49.4,
+  "online_s": 47.82,
+  "ratio_total_over_backbone": 290.59,
+  "ratio_online_over_backbone": 281.29,
+  "per_query_ms": {
+    "backbone_s": 0.005,
+    "retrieve_s": 1.388,
+    "cp_s": 0.106,
+    "fuse_eval_s": 0.021
+  },
+  "peak_gpu_MiB": 1432.8,
+  "notes": "build is one-off; online = retrieve + cp + fuse_eval; store_MiB_resident is the hypothetical full key matrix, never materialised (store is streamed in store_chunk blocks)"
+}
+[exit] GDELT_TCompoundE rc=0 2026-11-16T01:11:11+08:00
+P2_DONE 2026-11-16T01:11:11+08:00
+total 20
+drwxr-xr-x 2 root root  142 Nov 16 01:10 .
+drwxr-xr-x 3 root root 4096 Nov 16 00:22 ..
+-rw-r--r-- 1 root root 1059 Nov 16 01:11 GDELT_TCompoundE.json
+-rw-r--r-- 1 root root 1054 Nov 16 01:10 GDELT_TeRDy.json
+-rw-r--r-- 1 root root 1067 Nov 16 01:07 ICEWS05-15_TCompoundE.json
+-rw-r--r-- 1 root root 1066 Nov 16 01:06 ICEWS05-15_TeRDy.json

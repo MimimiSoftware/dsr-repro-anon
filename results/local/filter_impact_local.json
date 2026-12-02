@@ -1,0 +1,53 @@
+{
+  "ICEWS14": {
+    "n_rel": 230,
+    "valid": {
+      "n_directions": 17882,
+      "changed_directions": 530,
+      "changed_frac": 0.029638742869925065,
+      "extra_answers": 575,
+      "max_extra_per_query": 3
+    },
+    "test": {
+      "n_directions": 17926,
+      "changed_directions": 0,
+      "changed_frac": 0.0,
+      "extra_answers": 0,
+      "max_extra_per_query": 0
+    }
+  },
+  "ICEWS05-15": {
+    "n_rel": 251,
+    "valid": {
+      "n_directions": 92550,
+      "changed_directions": 2128,
+      "changed_frac": 0.022992976769313885,
+      "extra_answers": 2274,
+      "max_extra_per_query": 5
+    },
+    "test": {
+      "n_directions": 92184,
+      "changed_directions": 0,
+      "changed_frac": 0.0,
+      "extra_answers": 0,
+      "max_extra_per_query": 0
+    }
+  },
+  "GDELT": {
+    "n_rel": 20,
+    "valid": {
+      "n_directions": 494544,
+      "changed_directions": 112477,
+      "changed_frac": 0.22743577922288008,
+      "extra_answers": 150954,
+      "max_extra_per_query": 12
+    },
+    "test": {
+      "n_directions": 504718,
+      "changed_directions": 0,
+      "changed_frac": 0.0,
+      "extra_answers": 0,
+      "max_extra_per_query": 0
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "split": "valid",
+  "dataset": "ICEWS14",
+  "facts": 8941,
+  "queries": 17882,
+  "gate_name": "both",
+  "gate_open_fraction": 0.0,
+  "gate_open_rhs": 0.0,
+  "gate_open_lhs": 0.0,
+  "evidence": "rec",
+  "kernel": "signed",
+  "rec_h": 30.0,
+  "k": 64,
+  "l": 4,
+  "retrieve": "knn",
+  "compat": "conditional",
+  "period": 365,
+  "base_v1_mrr": 0.6539944266469784,
+  "base_v2_mrr": 0.6542422269420731,
+  "chosen": {
+    "g": 0.0,
+    "v1_mrr": 0.6539944266469784,
+    "v2_mrr": 0.6542422269420731,
+    "v2_h1": 0.5742563184969806
+  },
+  "v2_delta": 0.0,
+  "v1_delta": 0.0,
+  "v2_improved_fraction": 0.0,
+  "v2_worsened_fraction": 0.0,
+  "v2_gained_h1": 0.0,
+  "v2_lost_h1": 0.0,
+  "v2_base_mrr": 0.6542422269420731,
+  "zero_evidence_fraction": 0.03327368303321776,
+  "gold_evidence_positive_fraction": 0.542444916675987,
+  "grid": [
+    {
+      "g": 0.0,
+      "v1_mrr": 0.6539944266469784,
+      "v2_mrr": 0.6542422269420731,
+      "v2_h1": 0.5742563184969806
+    },
+    {
+      "g": 0.25,
+      "v1_mrr": 0.6539944266469784,
+      "v2_mrr": 0.6542422269420731,
+      "v2_h1": 0.5742563184969806
+    },
+    {
+      "g": 0.5,
+      "v1_mrr": 0.6539944266469784,
+      "v2_mrr": 0.6542422269420731,
+      "v2_h1": 0.5742563184969806
+    },
+    {
+      "g": 1.0,
+      "v1_mrr": 0.6539944266469784,
+      "v2_mrr": 0.6542422269420731,
+      "v2_h1": 0.5742563184969806
+    },
+    {
+      "g": 2.0,
+      "v1_mrr": 0.6539944266469784,
+      "v2_mrr": 0.6542422269420731,
+      "v2_h1": 0.5742563184969806
+    },
+    {
+      "g": 4.0,
+      "v1_mrr": 0.6539944266469784,
+      "v2_mrr": 0.6542422269420731,
+      "v2_h1": 0.5742563184969806
+    }
+  ],
+  "seconds": {
+    "index": 1.6892957999953069,
+    "backbone": 6.005056700028945,
+    "evidence_and_rank": 33.757770799973514,
+    "total": 39.762828000006266
+  },
+  "config": {
+    "data": "<workspace>/data",
+    "dataset": "ICEWS14",
+    "runtime": "<workspace>/runtime",
+    "run": "runs/TeRDy_ICEWS14_seed0",
+    "split": "valid",
+    "device": "cuda:0",
+    "batch": 64,
+    "seed": 0,
+    "valid_facts": 0,
+    "retrieve": "knn",
+    "k": 64,
+    "evidence": "rec",
+    "kernel": "signed",
+    "rec_h": 30.0,
+    "period": 0,
+    "l": 4,
+    "compat": "conditional",
+    "shrink": 20.0,
+    "min_cooccur": 3,
+    "no_compat": false,
+    "trust": "both",
+    "rules": "margin_ratio=1.0,min_ev_top=0.0,min_conc=0.0,min_rate=0.0",
+    "gamma_grid": [
+      0.0,
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "g": null,
+    "out": "<workspace>/v_smoke.json",
+    "selftest": false,
+    "tag": "smoke_backbone"
+  },
+  "hashes": {
+    "train": "c773abd81bfe65f4e6fb9f5f09c713683662ecaa61fe1926f59d4ff1209461da",
+    "valid": "3f7a7e87bd129744b37e83690d81afafb796d5b9f000a985fba7e82a97d6ea55",
+    "run_config": "8297bd63d57fa71e36dbb039cbe6efeb1e2cfaf469715f790eff62d389338c47"
+  },
+  "tag": "smoke_backbone"
+}

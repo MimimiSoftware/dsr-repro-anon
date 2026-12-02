@@ -1,0 +1,31 @@
+{
+ "combo": "ICEWS14/TeRDy",
+ "seed": "s1",
+ "n_q": 17926,
+ "buckets": {
+  "cp_empty": {
+   "n": 374,
+   "cp": 0.390775,
+   "dr": 0.384749,
+   "both": 0.384749,
+   "both_minus_dr": 0.0,
+   "share": 0.0209
+  },
+  "agree": {
+   "n": 7388,
+   "cp": 0.737415,
+   "dr": 0.740984,
+   "both": 0.740943,
+   "both_minus_dr": -4.1e-05,
+   "share": 0.4121
+  },
+  "conflict": {
+   "n": 10164,
+   "cp": 0.590916,
+   "dr": 0.595185,
+   "both": 0.595285,
+   "both_minus_dr": 0.0001,
+   "share": 0.567
+  }
+ }
+}

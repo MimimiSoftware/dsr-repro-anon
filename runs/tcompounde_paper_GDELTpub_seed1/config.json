@@ -1,0 +1,50 @@
+{
+  "data": "pubdata",
+  "dataset": "GDELT",
+  "model": "TCompoundE",
+  "seed": 1,
+  "out": "runs/tcompounde_paper_GDELTpub_seed1",
+  "smoke": false,
+  "max_epochs": 50,
+  "min_epochs": 50,
+  "patience": 999,
+  "valid_every": 5,
+  "min_delta": 0.0001,
+  "resume": false,
+  "rank": 0,
+  "hp_profile": "paper",
+  "hp": {
+    "rank": 6000,
+    "lr": 0.35,
+    "batch": 2000,
+    "emb": 0.001,
+    "time": 0.001,
+    "freq": 0.0
+  },
+  "sizes": [
+    500,
+    40,
+    500,
+    366
+  ],
+  "data_hashes": {
+    "train": "66388dfd3dad3e1388646fa6eb95e756aa52b3f4c305778ba8ade728d22e118f",
+    "valid": "71a06495b65d1a8a26a996fc25821a340c579bd80311310f4348c27f8eaae822",
+    "test": "d8f3109f36885b3c3730820d1671e45b839aa9d01a09634c3e546bf902116591",
+    "validation_filter": "d07d82b2e77a3a8a592f18022273c0811052bca6d6f3992dc1f445fda56b60df",
+    "test_filter": "e5adbacf05e335870916c55628b177b2e003f14b6e3d5c66304302d86065f568"
+  },
+  "code_hashes": {
+    "collect.py": "4606fcb90f477a44b131759f08a7a37cc83163443e41c407fae80a5ebfa717f2",
+    "common.py": "a6cfd7d5cfa8ef5da30e38433e7b4abdc1183009fed23a7acb9e8844d98d3934",
+    "eval_test.py": "e760040fa823c4100cc0d99c120115a24152174cc930540cfb946970228a06e5",
+    "models.py": "3f019771e2d073aeee046016776d8c9800c71faee9059c4f05a0a9f05ee3ccba",
+    "prepare.py": "7958eddc87780f17bf7fc0d28e174815de574065e8696e37643d042a31738e7f",
+    "regularizers.py": "38fe6d5e22274deffb78722a3533eda80cec524e9d986a758580e3c89569dd5d",
+    "test_protocol.py": "729c3b048db778837baa75d1cd35406ee7b1c3f5fda4eb262f85c5e708506a68",
+    "train_clean.py": "d5936738144f10bda13f40cf390d980e63f1dfb2dc8ba01a664e6a56226b1c81"
+  },
+  "torch": "2.4.0+cu121",
+  "numpy": "1.26.4",
+  "gpu": "NVIDIA GeForce RTX 3090"
+}

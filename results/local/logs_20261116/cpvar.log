@@ -1,0 +1,20 @@
+[skip] results/local/cpvar/cpvar_s0_valid.json
+[skip] results/local/cpvar/cpvar_s0_test.json
+[skip] results/local/cpvar/cpvar_s1_valid.json
+[skip] results/local/cpvar/cpvar_s1_test.json
+[skip] results/local/cpvar/cpvar_s2_valid.json
+=== seed 2 test 2026-11-16T01:17:09+08:00 ===
+  [chunk] 4096/10688 (8s)
+  [chunk] 8192/10688 (15s)
+  [chunk] 10688/10688 (20s)
+[base] all=0.4653785 v1=0.4750299 v2=0.4557270
+[cp_tau30_beta64] tau=30 beta=64 picked g1=0.5 all=0.4784914 dAll=+0.0131129
+[cp_flat] tau=1e+09 beta=0 picked g1=0.1 all=0.4661191 dAll=+0.0007406
+[cp_flat_beta] tau=1e+09 beta=64 picked g1=0.5 all=0.4689124 dAll=+0.0035339
+[cp_tau30_beta0] tau=30 beta=0 picked g1=0.1 all=0.4681474 dAll=+0.0027689
+[cp_tau3_beta64] tau=3 beta=64 picked g1=0.5 all=0.4954315 dAll=+0.0300531
+[cp_tau10_beta64] tau=10 beta=64 picked g1=0.5 all=0.4873976 dAll=+0.0220191
+[cp_tau90_beta64] tau=90 beta=64 picked g1=0.5 all=0.4734346 dAll=+0.0080561
+[cp_tau30_beta8] tau=30 beta=8 picked g1=0.1 all=0.4702030 dAll=+0.0048245
+[out] results/local/cpvar/cpvar_s2_test.json
+CPVAR_DONE 2026-11-16T01:17:38+08:00

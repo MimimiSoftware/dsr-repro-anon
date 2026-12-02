@@ -1,0 +1,121 @@
+{
+  "split": "valid",
+  "dataset": "ICEWS14",
+  "facts": 8941,
+  "queries": 17882,
+  "gate_name": "all",
+  "gate_open_fraction": 1.0,
+  "gate_open_rhs": 1.0,
+  "gate_open_lhs": 1.0,
+  "evidence": "rec",
+  "kernel": "signed",
+  "rec_h": 30.0,
+  "k": 64,
+  "l": 4,
+  "retrieve": "random",
+  "compat": "conditional",
+  "period": 365,
+  "base_v1_mrr": 0.6539944266469784,
+  "base_v2_mrr": 0.6542422269420731,
+  "chosen": {
+    "g": 0.25,
+    "v1_mrr": 0.6539966105443107,
+    "v2_mrr": 0.6542787009841212,
+    "v2_h1": 0.5742563184969806
+  },
+  "v2_delta": 3.647404204809579e-05,
+  "v1_delta": 2.1838973323085042e-06,
+  "v2_improved_fraction": 0.0038022813688212928,
+  "v2_worsened_fraction": 0.016886602549765154,
+  "v2_gained_h1": 0.00022366360993066427,
+  "v2_lost_h1": 0.00022366360993066427,
+  "v2_base_mrr": 0.6542422269420731,
+  "zero_evidence_fraction": 0.043842970584945753,
+  "gold_evidence_positive_fraction": 0.12409126495917683,
+  "grid": [
+    {
+      "g": 0.0,
+      "v1_mrr": 0.6539944266469784,
+      "v2_mrr": 0.6542422269420731,
+      "v2_h1": 0.5742563184969806
+    },
+    {
+      "g": 0.25,
+      "v1_mrr": 0.6539966105443107,
+      "v2_mrr": 0.6542787009841212,
+      "v2_h1": 0.5742563184969806
+    },
+    {
+      "g": 0.5,
+      "v1_mrr": 0.6539345519518466,
+      "v2_mrr": 0.6541663066862734,
+      "v2_h1": 0.5741444866920152
+    },
+    {
+      "g": 1.0,
+      "v1_mrr": 0.6535932141356923,
+      "v2_mrr": 0.6537954834055629,
+      "v2_h1": 0.5734734958622232
+    },
+    {
+      "g": 2.0,
+      "v1_mrr": 0.6518524243284363,
+      "v2_mrr": 0.6522652401907115,
+      "v2_h1": 0.5711250279579513
+    },
+    {
+      "g": 4.0,
+      "v1_mrr": 0.6376383311345603,
+      "v2_mrr": 0.6386337103478361,
+      "v2_h1": 0.5511071348691567
+    }
+  ],
+  "seconds": {
+    "index": 15.362887799972668,
+    "backbone": 21.283347000018694,
+    "evidence_and_rank": 20.188102399988566,
+    "total": 41.471449900011066
+  },
+  "config": {
+    "data": "<workspace>/data",
+    "dataset": "ICEWS14",
+    "runtime": "<workspace>/runtime",
+    "run": "runs/TeRDy_ICEWS14_seed0",
+    "split": "valid",
+    "device": "cuda:0",
+    "batch": 64,
+    "seed": 0,
+    "valid_facts": 0,
+    "retrieve": "random",
+    "k": 64,
+    "evidence": "rec",
+    "kernel": "signed",
+    "rec_h": 30.0,
+    "period": 0,
+    "l": 4,
+    "compat": "conditional",
+    "shrink": 20.0,
+    "min_cooccur": 3,
+    "no_compat": false,
+    "trust": "all",
+    "rules": "margin_ratio=1.0,min_ev_top=0.0,min_conc=0.0,min_rate=0.0",
+    "gamma_grid": [
+      0.0,
+      0.25,
+      0.5,
+      1.0,
+      2.0,
+      4.0
+    ],
+    "g": null,
+    "out": "<workspace>/v1_random.json",
+    "selftest": false,
+    "tag": "random"
+  },
+  "hashes": {
+    "train": "c773abd81bfe65f4e6fb9f5f09c713683662ecaa61fe1926f59d4ff1209461da",
+    "valid": "3f7a7e87bd129744b37e83690d81afafb796d5b9f000a985fba7e82a97d6ea55",
+    "run_config": "8297bd63d57fa71e36dbb039cbe6efeb1e2cfaf469715f790eff62d389338c47"
+  },
+  "tag": "random"
+}

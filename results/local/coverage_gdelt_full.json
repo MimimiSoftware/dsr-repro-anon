@@ -1,0 +1,108 @@
+{
+ "TeRDy": [
+  {
+   "seed": "s0",
+   "n_q": 504718,
+   "n_hist_min": 110,
+   "n_hist_max": 493,
+   "n_hist_median": 379,
+   "buckets": {
+    "many_10plus": {
+     "n": 504718,
+     "base": 0.331399,
+     "cp": 0.348282,
+     "dr": 0.402119,
+     "both": 0.413583,
+     "both_minus_dr": 0.011464
+    }
+   }
+  },
+  {
+   "seed": "s1",
+   "n_q": 504718,
+   "n_hist_min": 110,
+   "n_hist_max": 493,
+   "n_hist_median": 379,
+   "buckets": {
+    "many_10plus": {
+     "n": 504718,
+     "base": 0.330429,
+     "cp": 0.347527,
+     "dr": 0.402195,
+     "both": 0.413793,
+     "both_minus_dr": 0.011598
+    }
+   }
+  },
+  {
+   "seed": "s2",
+   "n_q": 504718,
+   "n_hist_min": 110,
+   "n_hist_max": 493,
+   "n_hist_median": 379,
+   "buckets": {
+    "many_10plus": {
+     "n": 504718,
+     "base": 0.330793,
+     "cp": 0.34807,
+     "dr": 0.402278,
+     "both": 0.413797,
+     "both_minus_dr": 0.011519
+    }
+   }
+  }
+ ],
+ "TCompoundE": [
+  {
+   "seed": "s0",
+   "n_q": 504718,
+   "n_hist_min": 110,
+   "n_hist_max": 493,
+   "n_hist_median": 379,
+   "buckets": {
+    "many_10plus": {
+     "n": 504718,
+     "base": 0.216996,
+     "cp": 0.226482,
+     "dr": 0.404145,
+     "both": 0.41058,
+     "both_minus_dr": 0.006435
+    }
+   }
+  },
+  {
+   "seed": "s1",
+   "n_q": 504718,
+   "n_hist_min": 110,
+   "n_hist_max": 493,
+   "n_hist_median": 379,
+   "buckets": {
+    "many_10plus": {
+     "n": 504718,
+     "base": 0.21631,
+     "cp": 0.226474,
+     "dr": 0.404776,
+     "both": 0.411001,
+     "both_minus_dr": 0.006225
+    }
+   }
+  },
+  {
+   "seed": "s2",
+   "n_q": 504718,
+   "n_hist_min": 110,
+   "n_hist_max": 493,
+   "n_hist_median": 379,
+   "buckets": {
+    "many_10plus": {
+     "n": 504718,
+     "base": 0.216426,
+     "cp": 0.226642,
+     "dr": 0.403644,
+     "both": 0.410232,
+     "both_minus_dr": 0.006588
+    }
+   }
+  }
+ ]
+}

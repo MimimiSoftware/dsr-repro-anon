@@ -1,0 +1,15 @@
+{
+  "dataset": "ICEWS05-15",
+  "split": "test",
+  "q_stride": 1,
+  "shuffle_values": false,
+  "evidence_only": [
+    {
+      "k": 256,
+      "tau": 0.05,
+      "all": 0.683471384676158,
+      "v1": 0.6848482037770988,
+      "v2": 0.6820945655752169
+    }
+  ]
+}
